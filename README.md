@@ -1,5 +1,9 @@
 # Mesh Repeater v2.1
 
+**[Скачать комплект v2.1.02 · ZIP](https://github.com/Alksndr55/mesh-repeater-v2.1/releases/download/v2.1.02/Mesh_Repeater_v2.1.02_KiCad.zip)** · [Релиз](https://github.com/Alksndr55/mesh-repeater-v2.1/releases/tag/v2.1.02)
+
+В архиве находятся исходники KiCad, инструкции и Boardview с NexusBV для Windows.
+
 Двухплатный солнечный LoRa-репитер. Рабочие платы POWER v2.1.02, LOGIC и SHIELD v2.1.01.
 
 | POWER | LOGIC |
