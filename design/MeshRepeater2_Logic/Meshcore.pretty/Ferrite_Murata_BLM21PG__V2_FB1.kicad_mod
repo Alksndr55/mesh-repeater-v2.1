@@ -1,0 +1,307 @@
+(footprint "Ferrite_Murata_BLM21PG__V2_FB1"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(locked yes)
+	(layer "F.Cu")
+	(descr "BLM21PG 0805; Murata C31E6 printed p60: a1.2mm, b3.0-4.0mm, d1.2mm for35um. Cu pads1.1x1.2 centres+-1.15 gives a1.2,b3.4. NSMD mask+0.05 is engineering assembly choice.")
+	(tags "ferrite bead BLM21PG0805")
+	(property "Reference" "REF**"
+		(at 2.5 2.25 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "cdd1cb06-bc14-40ba-b34f-9fe710fc9518")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Ferrite_Murata_BLM21PG__V2_FB1"
+		(at 0 1.6 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "96e0f370-2d2b-48bb-9545-ee918b9e7234")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2c8921d8-b867-4ff9-a1ad-4c83ef739fd5")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Separate RADIO branch from the single copper star NT2 after J11. FB1 feeds only HT-RA62 and C23/C24."
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9595ce8f-5d45-4154-8dff-d66399c1dfbf")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "MPN" "BLM21PG600SN1D"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "c1b0515a-8f81-472d-8ebd-b4306f58199a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC" ""
+		(at 0 0 270)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "cc836435-cbee-45ac-9243-de575fcdc6d9")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Vendor" "Other supplier; Danomsk exact stock not confirmed"
+		(at 0 0 270)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "41888dbb-509e-4eef-be5e-ef79b33bce65")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Vendor URL" "https://www.murata.com/en-eu/products/productdetail?partno=BLM21PG600SN1%23"
+		(at 0 0 270)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "9b811bf7-c771-4c40-bc1a-5d67764cd3a0")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Fit_NaIon" "yes"
+		(at 0 0 270)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "e8aed693-e4f4-4d53-9656-3dea959afeee")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Fit_LTO_2S" "yes"
+		(at 0 0 270)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "6bce99bb-ac1b-4974-b6d8-b8f8849d1444")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value_NaIon" "60R@100MHz / 3A"
+		(at 0 0 270)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "3c4dd3c4-9fdf-4671-8c2f-a731fdbea330")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value_LTO_2S" "60R@100MHz / 3A"
+		(at 0 0 270)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "f11d6dc8-3270-4af0-b1f2-1edb47fdba46")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Assembly" "Основная сборка для всех пяти вариантов батареи."
+		(at 0 0 270)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "c35e9087-f4ab-42ed-8c30-05cf04f6a9fb")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Nominal" "60R@100MHz"
+		(at 4.998262 2.25 90)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "37ef5b94-077b-4947-8645-570d9d35105f")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "MPN_NaIon" "BLM21PG600SN1D"
+		(at 0 0 270)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "7db7d11f-6c77-4060-9dbd-00cbd7df0602")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN_LTO_2S" "BLM21PG600SN1D"
+		(at 0 0 270)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "08af7ff5-1cc7-46fe-b4cb-8b651c76636d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Fit_NaIon_NoCold" "yes"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "bcaf2f6f-880c-4521-a4df-a0989262260b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value_NaIon_NoCold" "60R@100MHz / 3A"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "f630e5ba-9509-4766-ac84-91f9589aab53")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN_NaIon_NoCold" "BLM21PG600SN1D"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "4b791905-ab1d-47c1-bcd7-e6abf1e1b1d7")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.25 -0.745)
+		(end 0.25 -0.745)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fd0e99dd-bcf1-4727-9ba0-92e948a63f9c")
+	)
+	(fp_line
+		(start -0.25 0.745)
+		(end 0.25 0.745)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3cf8e355-d69c-4c2a-8063-776e8a2f776f")
+	)
+	(fp_rect
+		(start -1.95 -0.95)
+		(end 1.95 0.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "70f0d124-d19e-4548-8def-b000eb6fe908")
+	)
+	(fp_rect
+		(start -1 -0.625)
+		(end 1 0.625)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "9df4aa2b-f3c1-49e2-b271-b6a4b78e3e49")
+	)
+	(pad "1" smd roundrect
+		(at -1.15 0)
+		(size 1.1 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(solder_mask_margin 0.05)
+		(uuid "f0b07639-1666-4b1a-a7f4-aae508d74c21")
+	)
+	(pad "2" smd roundrect
+		(at 1.15 0)
+		(size 1.1 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(solder_mask_margin 0.05)
+		(uuid "4425917d-2666-4221-8145-701b9e70414d")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/FB1_BLM21_0805.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

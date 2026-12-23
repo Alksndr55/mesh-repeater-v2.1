@@ -1,0 +1,325 @@
+(footprint "NTC_TDK_B57861S_Onboard_or_Remote_P2.54mm__V2_TH1"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "TDK B57861S0103F040; formed flexible leads P2.54; body diameter <=2.41mm, body length <=6.5mm, vertical assembly <=12.5mm; keep4.5mm straight at body and bend radius>=0.75mm. Fit ONE sensor onboard or ONE remote sensor to these pads. Board pitch is assembly choice, not native factory lead pitch.")
+	(property "Reference" "REF**"
+		(at 3.27 -2.5 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "743b50af-fa41-4374-8da7-ef6b8da78ce4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "NTC_TDK_B57861S_Onboard_or_Remote_P2.54mm__V2_TH1"
+		(at 1.27 2.5 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e6b18a0c-d341-40ef-964a-a433607b5a67")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.tdk-electronics.tdk.com/inf/50/db/ntc/NTC_Mini_sensors_S861.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "88fb0a36-bea9-4014-a6c1-8a5f2b46fe1b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "B57861S0103F040, 10 кОм, B25/100 = 3988 К. Датчик COLD измеряет температуру платы POWER. Шаг 2,54 мм. Выносной датчик аккумулятора подключают отдельно к J14."
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5e513395-9446-4848-b2cf-1515ac290355")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "MPN" "B57861S0103F040"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "d731f649-5306-4c2b-a84d-5b42e8cccfa1")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Vendor" "Danomsk / TDK/EPCOS"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "4c9fffa6-e5ce-4231-8d5f-7dcd4fc0ccd9")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Vendor URL" "https://www.danomsk.ru/shop/6-rezistory/87-rezistory-nelineynye/272-termorezistory/153655-b57861s0103f040-ntc-termistor-10kom-0-06vt-1-2-41mm-epcos/"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "9160a01a-69b1-4259-9793-f42fc02a5724")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Fit_NaIon" "yes"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "c2157358-fbc3-4e95-89eb-ddffd18055e4")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Fit_LTO_2S" "no"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "cf1dd883-d93a-476d-835b-123b96ff4437")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value_NaIon" "10k NTC 1% B3988"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "3a424edb-3730-4a4e-9605-1194b0ac10c6")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value_LTO_2S" "10k NTC 1% B3988"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "90163768-1803-464b-bbcd-b7f9e5437030")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Assembly" "Только при R56 на 1,8 Ом. Для натрия узел ставится по выбору, для LiFePO₄ обязателен. Для LTO не паять."
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "b2a164da-383a-4d1f-9940-575fa6591a3b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Nominal" "10k NTC"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "3df49d5f-405d-4813-9c5f-8c1774b24b22")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN_NaIon" "B57861S0103F040"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "8d4963b6-b801-4529-8a3c-cf5c6d4f9af6")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN_LTO_2S" "B57861S0103F040"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "cac3740a-7188-455b-8895-0690a067c4ea")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "881d8303-388a-4891-998c-7d1f7205c991")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Fit_NaIon_NoCold" "no"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "ba857886-12e2-42f8-a15e-2762171f7c23")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value_NaIon_NoCold" "10k NTC 1% B3988"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "00d0f68d-0d47-45e5-9fb0-4dd3c41fe1a0")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN_NaIon_NoCold" "B57861S0103F040"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "22d059a7-26c1-4fbe-9143-6948dfe6fa11")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.95 -1.4)
+		(end 3.49 -1.4)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "d4d759c5-e978-4421-a6b7-6795154f20e6")
+	)
+	(fp_line
+		(start -0.95 1.4)
+		(end 3.49 1.4)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "52e62e52-15d7-4d85-99cf-25664c00caa8")
+	)
+	(fp_rect
+		(start -1.15 -1.55)
+		(end 3.69 1.55)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "0135bf35-d3b9-49a1-b465-6306debcc72d")
+	)
+	(fp_line
+		(start 0 0)
+		(end 0.9 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "f3c9f3bb-437a-42f3-bb5f-79e644b71d70")
+	)
+	(fp_line
+		(start 1.64 0)
+		(end 2.54 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "c4ccdbb2-bb3b-4864-acc7-6e0f08e1447e")
+	)
+	(fp_circle
+		(center 1.27 0)
+		(end 2.475 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "8a1eba95-d904-4e46-8711-95324fc8b2f3")
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 1.8 1.8)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "4ff0e7fe-92a5-479b-b6ae-81f02516f53c")
+	)
+	(pad "2" thru_hole circle
+		(at 2.54 0)
+		(size 1.8 1.8)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1a0246cf-b1e5-4a17-865f-28eec7197ebf")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/TDK_B57861S_Vertical_Approx.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

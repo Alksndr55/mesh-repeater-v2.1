@@ -1,0 +1,311 @@
+{
+  "status": "engineering_targets_only",
+  "resistor_corner_fraction": 0.0165,
+  "profiles": {
+    "NaIon_1S": {
+      "cv_at_sense_node_volts": {
+        "min": 3.789864562715199,
+        "typ": 3.878284,
+        "max": 3.981628985083884
+      },
+      "cv_per_cell_if_balanced_typ_volts": 3.878284,
+      "recharge_typ_volts": 3.715396072,
+      "internal_charger_ovp_top_static_volts": 4.379791883592273,
+      "c30_formula_pf": 13.245033112582782,
+      "dcdc_off_at_BAT_volts": {
+        "min": 2.2305784827701167,
+        "typ": 2.397991967871486,
+        "max": 2.5724579092936257
+      },
+      "dcdc_on_at_BAT_volts": {
+        "min": 2.5652738801984922,
+        "typ": 2.740562248995984,
+        "max": 2.923167305087273
+      },
+      "en_may_enable_before_vin_start_min_even_without_drops": true,
+      "min_cv_less_max_en_on_delta_before_path_drops_volts": 0.8666972576279259,
+      "margin_vs_example_cell_ceiling_at_top_cv_if_balanced_volts": 0.018371014916116035,
+      "margin_vs_example_cell_floor_at_min_off_if_balanced_volts": 0.23057848277011672,
+      "dan_assembly": {
+        "cv_at_sense_node_volts": {
+          "min": 3.7875502174126905,
+          "typ": 3.875863,
+          "max": 3.97907661921454
+        },
+        "cv_per_cell_if_balanced_typ_volts": 3.875863
+      }
+    },
+    "LTO_2S": {
+      "cv_at_sense_node_volts": {
+        "min": 5.1229274569601575,
+        "typ": 5.272779999999999,
+        "max": 5.451791725826131
+      },
+      "cv_per_cell_if_balanced_typ_volts": 2.6363899999999996,
+      "recharge_typ_volts": 5.0513232399999985,
+      "internal_charger_ovp_top_static_volts": 5.996970898408744,
+      "c30_formula_pf": 6.779661016949152,
+      "dcdc_off_at_BAT_volts": {
+        "min": 3.305413994081985,
+        "typ": 3.567469879518072,
+        "max": 3.8414355421846
+      },
+      "dcdc_on_at_BAT_volts": {
+        "min": 3.80175390364646,
+        "typ": 4.07710843373494,
+        "max": 4.364818958922217
+      },
+      "en_may_enable_before_vin_start_min_even_without_drops": false,
+      "min_cv_less_max_en_on_delta_before_path_drops_volts": 0.7581084980379407,
+      "dan_assembly": {
+        "cv_at_sense_node_volts": {
+          "min": 5.1229274569601575,
+          "typ": 5.272779999999999,
+          "max": 5.451791725826131
+        },
+        "cv_per_cell_if_balanced_typ_volts": 2.6363899999999996,
+        "dcdc_off_at_BAT_volts": {
+          "min": 3.305413994081985,
+          "typ": 3.567469879518072,
+          "max": 3.8414355421846
+        },
+        "dcdc_on_at_BAT_volts": {
+          "min": 3.80175390364646,
+          "typ": 4.07710843373494,
+          "max": 4.364818958922217
+        }
+      }
+    },
+    "NaIon_2S": {
+      "cv_at_sense_node_volts": {
+        "min": 7.252125135268076,
+        "typ": 7.500100000000001,
+        "max": 7.799968325622776
+      },
+      "cv_per_cell_if_balanced_typ_volts": 3.7500500000000003,
+      "recharge_typ_volts": 7.1850958,
+      "internal_charger_ovp_top_static_volts": 8.579965158185054,
+      "c30_formula_pf": 3.8095238095238093,
+      "dcdc_off_at_BAT_volts": {
+        "min": 4.106373149146117,
+        "typ": 4.438955823293172,
+        "max": 4.7870679128485465
+      },
+      "dcdc_on_at_BAT_volts": {
+        "min": 4.723169305735089,
+        "typ": 5.073092369477912,
+        "max": 5.439126681731909
+      },
+      "en_may_enable_before_vin_start_min_even_without_drops": false,
+      "min_cv_less_max_en_on_delta_before_path_drops_volts": 1.8129984535361672,
+      "margin_vs_example_cell_ceiling_at_top_cv_if_balanced_volts": 0.10001583718861218,
+      "margin_vs_example_cell_floor_at_min_off_if_balanced_volts": 0.05318657457305864,
+      "dan_assembly": {
+        "cv_at_sense_node_volts": {
+          "min": 7.252125135268076,
+          "typ": 7.500100000000001,
+          "max": 7.799968325622776
+        },
+        "cv_per_cell_if_balanced_typ_volts": 3.7500500000000003
+      }
+    },
+    "LiFePO4_1S": {
+      "cv_at_sense_node_volts": {
+        "min": 3.4403984220363992,
+        "typ": 3.512713,
+        "max": 3.596221738812913
+      },
+      "cv_per_cell_if_balanced_typ_volts": 3.512713,
+      "recharge_typ_volts": 3.365179054,
+      "internal_charger_ovp_top_static_volts": 3.9558439126942044,
+      "c30_formula_pf": 17.660044150110377,
+      "dcdc_off_at_BAT_volts": {
+        "min": 2.5612971016353066,
+        "typ": 2.7578313253012046,
+        "max": 2.9629125655677715
+      },
+      "dcdc_on_at_BAT_volts": {
+        "min": 2.945729272028636,
+        "typ": 3.151807228915663,
+        "max": 3.366752429344179
+      },
+      "en_may_enable_before_vin_start_min_even_without_drops": true,
+      "min_cv_less_max_en_on_delta_before_path_drops_volts": 0.07364599269222039,
+      "margin_vs_example_cell_ceiling_at_top_cv_if_balanced_volts": 0.05377826118708695,
+      "margin_vs_example_cell_floor_at_min_off_if_balanced_volts": 0.06129710163530655,
+      "dan_assembly": {
+        "cv_at_sense_node_volts": {
+          "min": 3.4380840767338907,
+          "typ": 3.5102919999999997,
+          "max": 3.5936693729435687
+        },
+        "cv_per_cell_if_balanced_typ_volts": 3.5102919999999997,
+        "dcdc_off_at_BAT_volts": {
+          "min": 2.558713362425423,
+          "typ": 2.755020080321285,
+          "max": 2.95986213856563
+        },
+        "dcdc_on_at_BAT_volts": {
+          "min": 2.9427569642799636,
+          "typ": 3.1485943775100402,
+          "max": 3.3632869205609217
+        }
+      }
+    },
+    "LiFePO4_2S": {
+      "cv_at_sense_node_volts": {
+        "min": 6.719825715691096,
+        "typ": 6.94327,
+        "max": 7.212924175673614
+      },
+      "cv_per_cell_if_balanced_typ_volts": 3.471635,
+      "recharge_typ_volts": 6.65165266,
+      "internal_charger_ovp_top_static_volts": 7.9342165932409765,
+      "c30_formula_pf": 4.278074866310161,
+      "dcdc_off_at_BAT_volts": {
+        "min": 5.0106818726056215,
+        "typ": 5.4228915662650605,
+        "max": 5.854717363598165
+      },
+      "dcdc_on_at_BAT_volts": {
+        "min": 5.76347701777064,
+        "typ": 6.1975903614457835,
+        "max": 6.652054755871886
+      },
+      "en_may_enable_before_vin_start_min_even_without_drops": false,
+      "min_cv_less_max_en_on_delta_before_path_drops_volts": 0.06777095981921022,
+      "margin_vs_example_cell_ceiling_at_top_cv_if_balanced_volts": 0.043537912163192694,
+      "margin_vs_example_cell_floor_at_min_off_if_balanced_volts": 0.005340936302810739,
+      "dan_assembly": {
+        "cv_at_sense_node_volts": {
+          "min": 6.719825715691096,
+          "typ": 6.94327,
+          "max": 7.212924175673614
+        },
+        "cv_per_cell_if_balanced_typ_volts": 3.471635,
+        "dcdc_off_at_BAT_volts": {
+          "min": 5.0106818726056215,
+          "typ": 5.4228915662650605,
+          "max": 5.854717363598165
+        },
+        "dcdc_on_at_BAT_volts": {
+          "min": 5.76347701777064,
+          "typ": 6.1975903614457835,
+          "max": 6.652054755871886
+        }
+      }
+    }
+  },
+  "charger_current_options": {
+    "0.28": {
+      "min": 0.6499894596303842,
+      "typ": 0.7142857142857143,
+      "max": 0.7807393420001452
+    },
+    "0.075": {
+      "min": 2.426627315953435,
+      "typ": 2.666666666666667,
+      "max": 2.914760210133876
+    }
+  },
+  "R1_assembly_guide": [
+    {
+      "target_A": 0.5,
+      "R1_ohm": 0.39,
+      "current_A": {
+        "min": 0.4666590992218144,
+        "typ": 0.5128205128205129,
+        "max": 0.5605308096411299
+      },
+      "R1_power_max_W": 0.12051412407284293
+    },
+    {
+      "target_A": 1.0,
+      "R1_ohm": 0.2,
+      "current_A": {
+        "min": 0.9099852434825381,
+        "typ": 1.0,
+        "max": 1.0930350788002032
+      },
+      "R1_power_max_W": 0.2350025419420437
+    },
+    {
+      "target_A": 1.5,
+      "R1_ohm": 0.13,
+      "current_A": {
+        "min": 1.3999772976654432,
+        "typ": 1.5384615384615385,
+        "max": 1.68159242892339
+      },
+      "R1_power_max_W": 0.3615423722185288
+    },
+    {
+      "target_A": 2.0,
+      "R1_ohm": 0.1,
+      "current_A": {
+        "min": 1.8199704869650761,
+        "typ": 2.0,
+        "max": 2.1860701576004065
+      },
+      "R1_power_max_W": 0.4700050838840874
+    },
+    {
+      "target_A": 2.5,
+      "R1_ohm": 0.082,
+      "current_A": {
+        "min": 2.2194762036159466,
+        "typ": 2.4390243902439024,
+        "max": 2.6659392165858615
+      },
+      "R1_power_max_W": 0.5731769315659602
+    },
+    {
+      "target_A": 3.0,
+      "R1_ohm": 0.075,
+      "current_A": {
+        "min": 2.426627315953435,
+        "typ": 2.666666666666667,
+        "max": 2.914760210133876
+      },
+      "R1_power_max_W": 0.6266734451787833
+    }
+  ],
+  "R71_F1_at_3A": {
+    "R71_volts": 0.06,
+    "R71_watts": 0.18,
+    "F1_typ_cold_volts": 0.051000000000000004,
+    "F1_typ_cold_watts": 0.15300000000000002,
+    "path_volts_excluding_connectors": 0.11100000000000002,
+    "INA226_current_LSB_A": 0.000125,
+    "INA226_power_LSB_W": 0.003125,
+    "INA226_calibration_value": 2048,
+    "INA226_nominal_ADC_current_range_A": [
+      -4.096,
+      4.095875
+    ],
+    "INA226_current_register_range_A": [
+      -4.096,
+      4.095875
+    ]
+  },
+  "L1_example_at_28V": {
+    "charger_out_volts": 7.799968325622776,
+    "effective_inductance_uh": 18.479999999999997,
+    "ripple_pp_a": 1.268742972105616,
+    "peak_a_at_high_option_max_cc": 3.549131696186684
+  },
+  "BAT_ADC_optional_MAIN": {
+    "assembly_default": "R27 R28 C25 all DNP; INA226 primary",
+    "powered_off_isolation": false,
+    "unclamped_AIN_max_volts_at_positive_transient": 2.8834541206152218,
+    "ain_to_bat_nominal_ratio": 0.15075034106412005,
+    "vbat_to_vain_nominal_multiplier": 6.633484162895928,
+    "thevenin_ohms": 37536.83492496589,
+    "settle_time_5tau_s": 0.018768417462482947,
+    "AIN_nominal_at_8V_BAT": 1.2060027285129604,
+    "divider_current_at_8p2V_a": 2.796725784447476e-05,
+    "divider_power_at_8p2V_w": 0.00022933151432469301,
+    "normal_BAT_full_scale_internal_0p6V": 15.920361990950227,
+    "requires_valid_SYS_3V3_while_BAT_is_applied": true
+  }
+}

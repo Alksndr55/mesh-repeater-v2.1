@@ -1,0 +1,72 @@
+{
+  "study": "reference/studies/cn3722-cold-current/kicad-ltspice/calculate_threshold_corners.py",
+  "study_sha256": "9a23e6f6dc5cb16c478420ef3845e42e87cde8d4d15851636dc88daf18362253",
+  "temperature": "TH1 body, degC. Static model, no thermal lag, mounting error or bench verification.",
+  "corner_count_per_direction": 8192,
+  "directions": {
+    "cold": "falling temperature: select reduced current",
+    "warm": "rising temperature: restore normal current"
+  },
+  "upper_leg": "R60 + R69",
+  "feedback_leg": "R70 + R62",
+  "ntc": "TDK B57861S0103F040, R/T 8016",
+  "schematic_fixed_ohms": {
+    "R59": 100000,
+    "R61": 100000,
+    "R62": 1000000,
+    "R70": 150000,
+    "R63": 100000,
+    "R66": 1000,
+    "R67": 1000000,
+    "R69": 30000
+  },
+  "default_fit": {
+    "R60_ohm": 51000.0,
+    "upper_leg_ohm": 81000.0,
+    "nominal_cold_C": -24.9300446849957,
+    "nominal_warm_C": -22.71383925607393,
+    "cold": {
+      "min_C": -26.93856853800905,
+      "max_C": -22.726154556150696,
+      "corners": 8192
+    },
+    "warm": {
+      "min_C": -24.98083415452376,
+      "max_C": -20.707504742657903,
+      "corners": 8192
+    }
+  },
+  "selected_cold_fit": {
+    "R60_ohm": 51000,
+    "upper_leg_ohm": 81000,
+    "nominal_cold_C": -24.9300446849957,
+    "nominal_warm_C": -22.71383925607393,
+    "cold": {
+      "min_C": -26.93856853800905,
+      "max_C": -22.726154556150696,
+      "corners": 8192
+    },
+    "warm": {
+      "min_C": -24.98083415452376,
+      "max_C": -20.707504742657903,
+      "corners": 8192
+    }
+  },
+  "lifepo4_fit": {
+    "R60_ohm": 360000,
+    "R56_ohm": 1.8,
+    "upper_leg_ohm": 390000,
+    "nominal_cold_C": -0.04607194897568423,
+    "nominal_warm_C": 6.336517434442326,
+    "cold": {
+      "min_C": -2.5385241353933248,
+      "max_C": 3.0134186725460044,
+      "corners": 8192
+    },
+    "warm": {
+      "min_C": 2.957577706054707,
+      "max_C": 9.119081101519125,
+      "corners": 8192
+    }
+  }
+}

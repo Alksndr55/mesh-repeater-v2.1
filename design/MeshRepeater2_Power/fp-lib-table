@@ -1,0 +1,17 @@
+(fp_lib_table
+	(version 7)
+	(lib
+		(name "Meshcore")
+		(type "KiCad")
+		(uri "${KIPRJMOD}/Meshcore.pretty")
+		(options "")
+		(descr "V2 local exact assembly graphic variants")
+	)
+	(lib
+		(name "Power_Regulator")
+		(type "KiCad")
+		(uri "${KIPRJMOD}/Power_Regulator.pretty")
+		(options "")
+		(descr "TPS63070 regulator project-local resources")
+	)
+)

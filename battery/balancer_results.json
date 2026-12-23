@@ -1,0 +1,206 @@
+{
+  "analysis": "Single cell DC sweep. Onset is 1 mA total at the cell; simulated, no bench results.",
+  "models_sha256": {
+    "LMV431A_TRANS.LIB": "d8a8a714ac476c70d256bbdf0a00754ed7ac08805749befd95c989c583ff33c8",
+    "Si2333CDS.lib": "229e45a704ecd62bb40ab5fc6ea81f071dcfa9a77755572146c5c632dfd6f0c6"
+  },
+  "corner_sign": "-1: early, +1: late; opposite divider tolerance signs, 1% and 100ppm/C, additional load temperature rise 40 C.",
+  "model_assumptions": "Knee 1.24 V nominal with 0.8 and 1.3 V sensitivities; reference and Iref corners from TI. MOS is a typical model. F2 cases include a 0.247 ohm series return, representing one active channel. Equal channel loads cancel out at F2.",
+  "profiles": {
+    "LTO_2S": {
+      "T25_corner0_knee1.24": {
+        "onset_v": 2.76728552654,
+        "cell_current_a": 0.0999203622341,
+        "load_a": 0.0928475633264,
+        "load_w": 0.259482161314,
+        "cathode_a": 0.00706011848524
+      },
+      "T25_corner-1_knee1.24": {
+        "onset_v": 2.69295879725,
+        "cell_current_a": 0.101318448782,
+        "load_a": 0.0941637828946,
+        "load_w": 0.263154755843,
+        "cathode_a": 0.00714203948155
+      },
+      "T25_corner1_knee1.24": {
+        "onset_v": 2.86771904353,
+        "cell_current_a": 1.28342817334e-05,
+        "load_a": 9.40374533798e-09,
+        "load_w": 2.69902063069e-15,
+        "cathode_a": 1.99999994344e-09
+      },
+      "T-40_corner-1_knee0.8": {
+        "onset_v": 2.6458179779,
+        "cell_current_a": 0.104093618691,
+        "load_a": 0.0948641821742,
+        "load_w": 0.265323349988,
+        "cathode_a": 0.00921680219471
+      },
+      "T-40_corner1_knee1.3": {
+        "onset_v": 2.96714304657,
+        "cell_current_a": 1.29921108964e-05,
+        "load_a": 2.28172151312e-11,
+        "load_w": 1.59920732157e-20,
+        "cathode_a": 1.99999994344e-09
+      },
+      "T60_corner-1_knee0.8": {
+        "onset_v": 2.65441370535,
+        "cell_current_a": 0.103730998933,
+        "load_a": 0.0945295095444,
+        "load_w": 0.264261484785,
+        "cathode_a": 0.00918885413557
+      },
+      "T60_corner1_knee1.3": {
+        "onset_v": 2.95731569839,
+        "cell_current_a": 1.31446531668e-05,
+        "load_a": 1.4749380739e-07,
+        "load_w": 6.66267286711e-13,
+        "cathode_a": 1.99999994344e-09
+      },
+      "T25_corner0_knee1.24_F2": {
+        "onset_v": 2.76753250892,
+        "cell_current_a": 0.0988335162401,
+        "load_a": 0.0920263528824,
+        "load_w": 0.254912359446,
+        "cathode_a": 0.00679459515959
+      },
+      "T-40_corner1_knee1.3_F2": {
+        "onset_v": 2.96739002864,
+        "cell_current_a": 1.29920963445e-05,
+        "load_a": 2.28171995187e-11,
+        "load_w": 1.59920521404e-20,
+        "cathode_a": 1.99999994344e-09
+      }
+    },
+    "NaIon_2S": {
+      "T25_corner0_knee1.24": {
+        "onset_v": 3.78244594431,
+        "cell_current_a": 0.105513460934,
+        "load_a": 0.0929508581758,
+        "load_w": 0.371514073764,
+        "cathode_a": 0.0125099150464
+      },
+      "T25_corner-1_knee1.24": {
+        "onset_v": 3.68879920411,
+        "cell_current_a": 0.106958337128,
+        "load_a": 0.0942696109414,
+        "load_w": 0.376780821517,
+        "cathode_a": 0.0126359164715
+      },
+      "T25_corner1_knee1.24": {
+        "onset_v": 3.88849916011,
+        "cell_current_a": 0.104107514024,
+        "load_a": 0.0916685014963,
+        "load_w": 0.366392594904,
+        "cathode_a": 0.0123864021152
+      },
+      "T-40_corner-1_knee0.8": {
+        "onset_v": 3.61846762063,
+        "cell_current_a": 0.109713882208,
+        "load_a": 0.0949140712619,
+        "load_w": 0.37943211942,
+        "cathode_a": 0.0147468838841
+      },
+      "T-40_corner1_knee1.3": {
+        "onset_v": 3.9837858479,
+        "cell_current_a": 0.101007066667,
+        "load_a": 0.0910916179419,
+        "load_w": 0.364114760911,
+        "cathode_a": 0.00986282713711
+      },
+      "T60_corner-1_knee0.8": {
+        "onset_v": 3.63289060617,
+        "cell_current_a": 0.109357006848,
+        "load_a": 0.0946019589901,
+        "load_w": 0.378095315756,
+        "cathode_a": 0.0147021664307
+      },
+      "T60_corner1_knee1.3": {
+        "onset_v": 3.96771075727,
+        "cell_current_a": 0.103409141302,
+        "load_a": 0.0913437977433,
+        "load_w": 0.365057274876,
+        "cathode_a": 0.0120126642287
+      },
+      "T25_corner0_knee1.24_F2": {
+        "onset_v": 3.78269292617,
+        "cell_current_a": 0.104793943465,
+        "load_a": 0.0923490077257,
+        "load_w": 0.366718588177,
+        "cathode_a": 0.0123925935477
+      },
+      "T-40_corner1_knee1.3_F2": {
+        "onset_v": 3.98403282995,
+        "cell_current_a": 0.0387225262821,
+        "load_a": 0.0340660251677,
+        "load_w": 0.0509242163369,
+        "cathode_a": 0.00460388511419
+      }
+    },
+    "LiFePO4_2S": {
+      "T25_corner0_knee1.24": {
+        "onset_v": 3.47327419654,
+        "cell_current_a": 0.10452414304,
+        "load_a": 0.0935027226806,
+        "load_w": 0.340967608888,
+        "cathode_a": 0.0109235132113
+      },
+      "T25_corner-1_knee1.24": {
+        "onset_v": 3.39257087204,
+        "cell_current_a": 0.105960763991,
+        "load_a": 0.0948290973902,
+        "load_w": 0.345799808115,
+        "cathode_a": 0.011033535935
+      },
+      "T25_corner1_knee1.24": {
+        "onset_v": 3.56061933981,
+        "cell_current_a": 0.103126354516,
+        "load_a": 0.0922129452229,
+        "load_w": 0.336268629506,
+        "cathode_a": 0.0108156623319
+      },
+      "T-40_corner-1_knee0.8": {
+        "onset_v": 3.32913501583,
+        "cell_current_a": 0.10871540755,
+        "load_a": 0.0954831391573,
+        "load_w": 0.348275117958,
+        "cathode_a": 0.0131339430809
+      },
+      "T-40_corner1_knee1.3": {
+        "onset_v": 3.63746700389,
+        "cell_current_a": 0.100133888423,
+        "load_a": 0.0916294381022,
+        "load_w": 0.334154762954,
+        "cathode_a": 0.00840673875064
+      },
+      "T60_corner-1_knee0.8": {
+        "onset_v": 3.3418259347,
+        "cell_current_a": 0.108357436955,
+        "load_a": 0.0951650813222,
+        "load_w": 0.347018322424,
+        "cathode_a": 0.0130941169336
+      },
+      "T60_corner1_knee1.3": {
+        "onset_v": 3.62337784579,
+        "cell_current_a": 0.102429591119,
+        "load_a": 0.0918837636709,
+        "load_w": 0.335024514495,
+        "cathode_a": 0.0104480357841
+      },
+      "T25_corner0_knee1.24_F2": {
+        "onset_v": 3.47352117889,
+        "cell_current_a": 0.103750213981,
+        "load_a": 0.092845633626,
+        "load_w": 0.336192140434,
+        "cathode_a": 0.0108073595911
+      },
+      "T-40_corner1_knee1.3_F2": {
+        "onset_v": 3.63771398597,
+        "cell_current_a": 0.0262043159455,
+        "load_a": 0.0215744841844,
+        "load_w": 0.0185250099065,
+        "cathode_a": 0.00453149387613
+      }
+    }
+  }
+}

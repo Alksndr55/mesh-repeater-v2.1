@@ -1,0 +1,232 @@
+{
+  "status": "engineering_targets_only",
+  "applies_to": [
+    "v1.1 MAIN",
+    "v2.1 POWER",
+    "v2.1 LOGIC"
+  ],
+  "sources": {
+    "CN3722": "https://consonance-elec.com/108.html",
+    "CN3722_Rev_1_2_local": "../../../reference/CN3722_rev1.2.pdf",
+    "CN3722_TEMP": "https://consonance-elec.com/static/upload/file/20220329/1648535392188848.pdf",
+    "TPS63070": "https://www.ti.com/lit/ds/symlink/tps63070.pdf",
+    "INA226": "https://www.ti.com/lit/ds/symlink/ina226.pdf",
+    "Q1": "https://www.aosmd.com/res/datasheets/AOD4185.pdf",
+    "D1_D2": "https://www.vishay.com/docs/88982/ss5p4.pdf",
+    "R1_high_current": "https://www.bourns.com/docs/product-datasheets/cra.pdf",
+    "D6": "https://www.st.com/resource/en/datasheet/sm6t10ca.pdf",
+    "D7": "https://www.vishay.com/docs/88940/smbj3v3.pdf",
+    "D7_5V": "https://www.littelfuse.com/products/overvoltage-protection/tvs-diodes/surface-mount/smbj/smbj5-0a",
+    "LMV431A": "https://www.ti.com/lit/ds/symlink/lmv431.pdf",
+    "F1_F2": "https://www.schurter.com/en/datasheet/typ_MGA.pdf",
+    "Delong_example_sodium_4V": "https://www.delongtop.com/product/3v-10ah-32140-rechargeable-cylindrical-sodium-ion-battery-cells/",
+    "PowerSonic_example_LFP_18650": "https://www.power-sonic.com/wp-content/uploads/2020/08/PSL-FP-IFR18650EC_Data_Sheet.pdf",
+    "Unigrid_example_sodium": "https://unigridbattery.com/wp-content/uploads/2025/07/UNIGRID_TechnicalBrochure_final.pdf",
+    "Nordic_IO_limits": "https://docs.nordicsemi.com/r/bundle/ps_nrf52840/page/abs_max_ratings.html",
+    "Nordic_SAADC": "https://docs.nordicsemi.com/r/bundle/ps_nrf52840/page/saadc.html"
+  },
+  "assumptions": {
+    "resistor_initial_tolerance_fraction": 0.01,
+    "divider_tcr_abs_ppm_per_c": 100,
+    "delta_temperature_c_from_25": 65,
+    "charger_fb_v_min_typ_max": [
+      2.392,
+      2.416,
+      2.44
+    ],
+    "charger_fb_bias_na_min_typ_max": [
+      0,
+      50,
+      300
+    ],
+    "charger_fb_bottom_R4_ohm": 100000,
+    "converter_en_falling_v_min_typ_max": [
+      0.67,
+      0.7,
+      0.73
+    ],
+    "converter_en_rising_v_min_typ_max": [
+      0.77,
+      0.8,
+      0.83
+    ],
+    "converter_en_input_current_na_min_typ_max": [
+      -200,
+      0,
+      200
+    ],
+    "converter_en_bottom_R16_ohm": 24900,
+    "converter_vin_guaranteed_start_min_v": 3.0,
+    "converter_vin_running_min_v": 2.0,
+    "converter_vin_recommended_max_v": 16.0,
+    "converter_vin_absolute_max_v": 20.0,
+    "charger_current_sense_v_min_typ_max": [
+      0.185,
+      0.2,
+      0.215
+    ],
+    "R71_ohm": 0.02,
+    "ina226_current_lsb_a": 0.000125,
+    "ina226_calibration_constant": 0.00512,
+    "ina226_shunt_lsb_v": 2.5e-06,
+    "F1_cold_resistance_typ_ohm": 0.017,
+    "R1_current_options_ohm": [
+      0.28,
+      0.075
+    ],
+    "R1_assembly_guide_target_A_and_ohm": [
+      [0.5, 0.39], [1.0, 0.2], [1.5, 0.13],
+      [2.0, 0.10], [2.5, 0.082], [3.0, 0.075]
+    ],
+    "L1_candidate_uh": 33,
+    "L1_candidate_dc_tolerance_fraction": 0.2,
+    "L1_ripple_assumed_extra_inductance_drop_fraction": 0.3,
+    "charger_switching_frequency_min_hz": 240000,
+    "charger_max_recommended_input_v": 28.0
+  },
+  "profiles": [
+    {
+      "id": "NaIon_1S",
+      "cold_fit_MAIN": {"R60_ohm": 51000, "R56_ohm": 1.8},
+      "previous_variant": "NaIon_COLD",
+      "series_cells": 1,
+      "example_cell_voltage_ceiling_v": 4.0,
+      "example_cell_voltage_floor_v": 2.0,
+      "charger_R3_ohm": 60400,
+      "charger_R77_ohm": 0,
+      "charger_C30_candidate_pf": 12,
+      "converter_R15_ohm": 60400,
+      "converter_R76_ohm": 0,
+      "D6_candidate": "SM6T7V5A",
+      "D7_candidate": null,
+      "cold_charger_mode": "Optional COLD reduces charge current at about -25 C board temperature and restores normal current at about -23 C.",
+      "pack_control": "MAIN operates from the voltage across the battery terminals.",
+      "dan_assembly": {
+        "R3_ohm": 56000,
+        "R77_ohm": 4300,
+        "R15_ohm": 100000,
+        "R76_ohm": 0,
+        "R16_ohm": null
+      }
+    },
+    {
+      "id": "LTO_2S",
+      "previous_variant": "LTO_2S",
+      "series_cells": 2,
+      "example_cell_voltage_ceiling_v": null,
+      "example_cell_voltage_floor_v": null,
+      "charger_R3_ohm": 118000,
+      "charger_R77_ohm": 0,
+      "charger_C30_candidate_pf": 6.8,
+      "converter_R15_ohm": 102000,
+      "converter_R76_ohm": 0,
+      "D6_candidate": "SM6T7V5A",
+      "D7_candidate": "SMBJ3V3",
+      "balancer_MAIN": {"R48_R52_ohm": 122000, "R50_R54_ohm": 100000, "R49_R53_ohm": 30.1, "full_current_test_v": 2.8},
+      "cold_charger_mode": "COLD omitted. Use the charging temperature range specified for the LTO cell.",
+      "pack_control": "MAIN operates from the voltage across the battery terminals. The optional balancer connects to the cell midpoint through J12.2.",
+      "dan_assembly": {
+        "R3_ohm": 100000,
+        "R77_ohm": 18000,
+        "R15_ohm": 100000,
+        "R76_ohm": 2000,
+        "R16_ohm": 24900
+      }
+    },
+    {
+      "id": "NaIon_2S",
+      "cold_fit_MAIN": {"R60_ohm": 51000, "R56_ohm": 1.8},
+      "series_cells": 2,
+      "example_cell_voltage_ceiling_v": 4.0,
+      "example_cell_voltage_floor_v": 2.0,
+      "charger_R3_ohm": 210000,
+      "charger_R77_ohm": 0,
+      "charger_C30_candidate_pf": 3.9,
+      "converter_R15_ohm": 133000,
+      "converter_R76_ohm": 0,
+      "D6_candidate": "SM6T10A",
+      "D7_candidate": "SMBJ5.0A",
+      "balancer_MAIN": {"R48_R52_ohm": 51100, "R50_R54_ohm": 24900, "R49_R53_ohm": 43, "full_current_test_v": 4.0},
+      "cold_charger_mode": "Optional COLD reduces charge current at about -25 C board temperature and restores normal current at about -23 C.",
+      "pack_control": "MAIN operates from the voltage across the battery terminals. The optional balancer connects to the cell midpoint through J12.2.",
+      "dan_assembly": {
+        "R3_ohm": 200000,
+        "R77_ohm": 10000,
+        "R15_ohm": 100000,
+        "R76_ohm": 0,
+        "R16_ohm": null
+      }
+    },
+    {
+      "id": "LiFePO4_1S",
+      "series_cells": 1,
+      "example_cell_voltage_ceiling_v": 3.65,
+      "example_cell_voltage_floor_v": 2.5,
+      "charger_R3_ohm": 45300,
+      "charger_R77_ohm": 0,
+      "charger_C30_candidate_pf": 18,
+      "converter_R15_ohm": 73200,
+      "converter_R76_ohm": 0,
+      "D6_candidate": "SM6T7V5A",
+      "D7_candidate": null,
+      "cold_charger_mode": "COLD reduces charge current at about 0 C board temperature and restores normal current at about +6 C. A separate battery protection circuit with a cell temperature sensor is needed for charge cutoff.",
+      "cold_fit_MAIN": {"R60_ohm": 360000, "R56_ohm": 1.8},
+      "pack_control": "MAIN operates from the voltage across the battery terminals.",
+      "dan_assembly": {
+        "R3_ohm": 39000,
+        "R77_ohm": 6200,
+        "R15_ohm": 68000,
+        "R76_ohm": 5100,
+        "R16_ohm": 24900
+      }
+    },
+    {
+      "id": "LiFePO4_2S",
+      "series_cells": 2,
+      "example_cell_voltage_ceiling_v": 3.65,
+      "example_cell_voltage_floor_v": 2.5,
+      "charger_R3_ohm": 187000,
+      "charger_R77_ohm": 0,
+      "charger_C30_candidate_pf": 4.3,
+      "converter_R15_ohm": 165000,
+      "converter_R76_ohm": 3000,
+      "D6_candidate": "SM6T10A",
+      "D7_candidate": "SMBJ5.0A",
+      "balancer_MAIN": {"R48_R52_ohm": 24000, "R50_R54_ohm": 13300, "R49_R53_ohm": 39, "full_current_test_v": 3.65},
+      "cold_charger_mode": "COLD reduces charge current at about 0 C board temperature and restores normal current at about +6 C. A separate battery protection circuit with a cell temperature sensor is needed for charge cutoff.",
+      "cold_fit_MAIN": {"R60_ohm": 360000, "R56_ohm": 1.8},
+      "pack_control": "MAIN operates from the voltage across the battery terminals. The optional balancer connects to the cell midpoint through J12.2.",
+      "dan_assembly": {
+        "R3_ohm": 160000,
+        "R77_ohm": 27000,
+        "R15_ohm": 150000,
+        "R76_ohm": 18000,
+        "R16_ohm": 24900
+      }
+    }
+  ],
+  "optional_bat_adc_MAIN": {
+    "status": "optional_DNP_direct_divider_only",
+    "applies_to": "v1.1 MAIN; v2.1 LOGIC",
+    "references": [
+      "R27",
+      "R28",
+      "C25"
+    ],
+    "removed_references": [
+      "U16",
+      "U17",
+      "R90",
+      "C81",
+      "C82"
+    ],
+    "upper_R27_ohm": 249000,
+    "lower_R28_ohm": 44200,
+    "filter_C25_f": 1e-07,
+    "saadc_gain": 0.25,
+    "positive_transient_example_v": 18.6,
+    "default_fit": false,
+    "powered_off_isolation": false,
+    "fit_condition": "Validate all power sequences; BAT_ADC must remain within nRF52840 input limits, including SYS_3V3=0. Small divider current is not proof of compliance."
+  }
+}

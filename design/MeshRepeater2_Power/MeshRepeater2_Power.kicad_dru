@@ -1,0 +1,7 @@
+(version 1)
+
+# TI RNM0015A land pattern: 0.15 mm is confined to the U2 pads.
+# All other copper retains the 0.20 mm Default net-class clearance.
+(rule "TI RNM0015A pad pattern only"
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Reference == 'U2' && B.Reference == 'U2'")
+  (constraint clearance (min 0.15mm)))

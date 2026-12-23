@@ -1,0 +1,4320 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "e5b1a43e-93ab-5ad1-a03b-c03d81505ac6")
+	(paper "A3")
+	(title_block
+		(title "Балансир 2S")
+		(rev "v2.1.02")
+		(date "2026-12-04")
+	)
+	(lib_symbols
+		(symbol "Meshcore:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.6)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy -1.905 -1.27)
+						(xy 1.905 -1.27)
+					)
+					(stroke
+						(width 0.18)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -2.54)
+						(xy 1.27 -2.54)
+					)
+					(stroke
+						(width 0.18)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.635 -3.81)
+						(xy 0.635 -3.81)
+					)
+					(stroke
+						(width 0.18)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 -1.27)
+					)
+					(stroke
+						(width 0.18)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Meshcore:J3_LTO"
+			(pin_names
+				(offset 0.6)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 16.51 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "J3_LTO"
+				(at 0 13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "J3_LTO_0_1"
+				(rectangle
+					(start -5.08 10.16)
+					(end 5.08 -10.16)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "J3_LTO_1_1"
+				(pin passive line
+					(at 10.16 5.08 180)
+					(length 5.08)
+					(name "PACK+"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 0 180)
+					(length 5.08)
+					(name "MID"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -5.08 180)
+					(length 5.08)
+					(name "PACK-"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Meshcore:Bal_R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Bal_R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Bal_R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Meshcore:Bal_PMOS_GSD"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 5.08 -1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "Q_PMOS_GSD"
+				(at 5.08 -0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "P-MOSFET transistor, gate/source/drain"
+				(at 0 -0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "transistor PMOS P-MOS P-MOSFET"
+				(at 0 -0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Bal_PMOS_GSD_0_1"
+				(polyline
+					(pts
+						(xy 0.254 -1.905)
+						(xy 0.254 1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 -0)
+						(xy -2.54 -0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -2.286)
+						(xy 0.762 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.778)
+						(xy 3.302 -1.778)
+						(xy 3.302 1.778)
+						(xy 0.762 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -0.508)
+						(xy 0.762 0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 1.27)
+						(xy 0.762 2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.651 -0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 -0)
+						(xy 1.27 -0.381)
+						(xy 1.27 0.381)
+						(xy 2.286 -0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54)
+						(xy 2.54 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54)
+						(xy 2.54 -0)
+						(xy 0.762 -0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.921 0.381)
+						(xy 3.683 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 0.381)
+						(xy 2.921 -0.254)
+						(xy 3.683 -0.254)
+						(xy 3.302 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Bal_PMOS_GSD_1_1"
+				(pin input line
+					(at -5.08 -0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Meshcore:Bal_LMV431A"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 6.35 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "LMV431A"
+				(at 6.35 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Meshcore:SOT-23-5"
+				(at 4.826 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lmv431.pdf"
+				(at 9.144 1.778 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Description" "1.24 V shunt regulator, SOT-23-5"
+				(at 7.112 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode device shunt regulator"
+				(at -0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at -0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Bal_LMV431A_0_1"
+				(polyline
+					(pts
+						(xy 2.794 -2.794)
+						(xy -2.794 -2.794)
+						(xy 0 2.794)
+						(xy 2.794 -2.794)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.794 1.524)
+						(xy 2.794 2.794)
+						(xy -2.794 2.794)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Bal_LMV431A_1_1"
+				(polyline
+					(pts
+						(xy -2.794 0)
+						(xy -1.397 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				
+    (pin no_connect line (at 1.27 1.27 0) (length 0) (hide yes) (name "NC" (effects (font (size 1 1)))) (number "1" (effects (font (size 1 1)))))
+    (pin no_connect line (at -1.27 1.27 0) (length 0) (hide yes) (name "A_NC" (effects (font (size 1 1)))) (number "2" (effects (font (size 1 1)))))
+    (pin passive line
+					(at -0.0 5.08 270)
+					(length 2.286)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0.0 0)
+					(length 2.286)
+					(name "REF"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -0.0 -5.08 90)
+					(length 2.286)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(symbol
+		(lib_id "Meshcore:J3_LTO")
+		(at 30.48 175.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "35254fbd-dffa-52bd-bd7f-af0113f303f5")
+		(property "Reference" "J12"
+			(at 30.48 158.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2S + MID -"
+			(at 30.48 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Meshcore:Degson_15EDGRC_1x03_P3.50mm"
+			(at 30.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.degson.com/content/details_552_4151737.html?lang=en"
+			(at 30.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Degson 3.5 mm pluggable terminal. Mate with 15EDGK-3.5-03P. 2S: 1 PACK+, 2 CELL MIDPOINT, 3 PACK-."
+			(at 30.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "15EDGRC-3.5-03P"
+			(at 30.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_LiFePO4_1S" "15EDGRC-3.5-03P"
+			(at 30.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_LiFePO4_1S" "2S + MID -"
+			(at 30.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_LiFePO4_1S" "no"
+			(at 30.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_NaIon_COLD" "15EDGRC-3.5-03P"
+			(at 30.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_NaIon_COLD" "2S + MID -"
+			(at 30.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_NaIon_COLD" "no"
+			(at 30.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_NaIon_1S" "15EDGRC-3.5-03P"
+			(at 30.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_NaIon_1S" "2S + MID -"
+			(at 30.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_NaIon_1S" "no"
+			(at 30.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 30.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Vendor" "Degson"
+			(at 30.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Vendor URL" "https://www.degson.com/content/details_552_4151737.html?lang=en"
+			(at 30.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_NaIon" "no"
+			(at 30.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_LTO_2S" "yes"
+			(at 30.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_LiFePO4_2S" "15EDGRC-3.5-03P"
+			(at 30.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_LiFePO4_2S" "2S + MID -"
+			(at 30.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_LiFePO4_2S" "yes"
+			(at 30.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_NaIon_2S" "15EDGRC-3.5-03P"
+			(at 30.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_NaIon_2S" "2S + MID -"
+			(at 30.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_NaIon_2S" "yes"
+			(at 30.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_NaIon" "2S + MID -"
+			(at 30.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_LTO_2S" "2S + MID -"
+			(at 30.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Assembly" "Только для 2S. Разъём J8 не паять. 1 — плюс, 2 — середина, 3 — минус."
+			(at 30.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Nominal" "BAT/MID"
+			(at 30.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_NaIon" "15EDGRC-3.5-03P"
+			(at 30.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_LTO_2S" "15EDGRC-3.5-03P"
+			(at 30.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_NaIon_NoCold" "no"
+			(at 30.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_NaIon_NoCold" "2S + MID -"
+			(at 30.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_NaIon_NoCold" "15EDGRC-3.5-03P"
+			(at 30.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "21336e8c-c21a-4560-86db-9075ff6d897b")
+		)
+		(pin "2"
+			(uuid "5523b043-4fad-40f5-a0a1-6a3ee6ce3457")
+		)
+		(pin "3"
+			(uuid "d25ccd82-0d11-4126-8313-9fcc7d6b683d")
+		)
+		(instances
+			(project "MeshRepeater2_Power"
+				(path "/4936dedf-697f-5d13-9744-01d670b7457a/b94b0400-37ec-5d3b-b4f2-af41f4a10e9c"
+					(reference "J12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Meshcore:GND")
+		(at 40.64 180.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d1e9185d-3a63-5d52-bfeb-4867b9b37103")
+		(property "Reference" "#PWR16002"
+			(at 40.64 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 40.64 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 40.64 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 40.64 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f995fe89-8d6d-4530-a29c-703fb67dc0cb")
+		)
+		(instances
+			(project "MeshRepeater2_Power"
+				(path "/4936dedf-697f-5d13-9744-01d670b7457a/b94b0400-37ec-5d3b-b4f2-af41f4a10e9c"
+					(reference "#PWR16002")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 40.64 170.18)
+			(xy 48.26 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a860faa-7311-4b37-8770-315ff9b3e25d")
+	)
+	(wire
+		(pts
+			(xy 40.64 175.26)
+			(xy 48.26 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae6740ee-d55d-4393-8f4a-6065082b724f")
+	)
+	(symbol
+		(lib_id "Meshcore:Bal_R")
+		(at 30.48 59.69 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(uuid "2e779192-385e-5ada-a8d7-b2ecfcc85bf5")
+		(property "Reference" "R52"
+			(at 37.48 57.69 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "122k 1%"
+			(at 37.48 60.69 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Meshcore:R_0805_2012Metric"
+			(at 30.48 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0805FR-07122KL"
+			(at 30.48 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "0786433e-a4fd-5816-8ac2-0ae5ccf76136")
+		)
+		(pin "2"
+			(uuid "4fe1e56c-81d2-5bae-8577-a26140ae3186")
+		)
+		(instances
+			(project "MeshRepeater2_Power"
+				(path "/4936dedf-697f-5d13-9744-01d670b7457a/b94b0400-37ec-5d3b-b4f2-af41f4a10e9c"
+					(reference "R52")
+					(unit 1)
+					(variant
+						(name "Service_Manual")
+						(dnp no)
+					)
+				)
+			)
+		)
+		(property "Fit_NaIon" "no"
+			(at 30.48 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_NaIon_NoCold" "no"
+			(at 30.48 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_LTO_2S" "yes"
+			(at 30.48 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_LiFePO4_2S" "RC0805FR-0724KL"
+			(at 30.48 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_LiFePO4_2S" "24k 1%"
+			(at 30.48 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_NaIon_2S" "RC0805FR-0751K1L"
+			(at 30.48 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_NaIon_2S" "51.1k 1%"
+			(at 30.48 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_LiFePO4_2S" "yes"
+			(at 30.48 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_NaIon_2S" "yes"
+			(at 30.48 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_LTO_2S" "122k 1%"
+			(at 30.48 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_LTO_2S" "RC0805FR-07122KL"
+			(at 30.48 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Assembly" "Только для 2S с тремя проводами. Для батареи с двумя проводами и своим балансиром не паять."
+			(at 30.48 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Meshcore:Bal_R")
+		(at 30.48 100.33 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(uuid "0e006958-15e1-5ddd-80a4-6f43fdc8f38a")
+		(property "Reference" "R54"
+			(at 37.48 98.33 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k 1%"
+			(at 37.48 101.33 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Meshcore:R_0805_2012Metric"
+			(at 30.48 100.33 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0805FR-07100KL"
+			(at 30.48 100.33 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "913504a7-9044-5c0d-9786-0452c4cd0f24")
+		)
+		(pin "2"
+			(uuid "e68a265a-a80b-56cb-ad75-70478c16c823")
+		)
+		(instances
+			(project "MeshRepeater2_Power"
+				(path "/4936dedf-697f-5d13-9744-01d670b7457a/b94b0400-37ec-5d3b-b4f2-af41f4a10e9c"
+					(reference "R54")
+					(unit 1)
+					(variant
+						(name "Service_Manual")
+						(dnp no)
+					)
+				)
+			)
+		)
+		(property "Fit_NaIon" "no"
+			(at 30.48 100.33 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_NaIon_NoCold" "no"
+			(at 30.48 100.33 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_LTO_2S" "yes"
+			(at 30.48 100.33 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_LiFePO4_2S" "RC0805FR-0713K3L"
+			(at 30.48 100.33 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_LiFePO4_2S" "13.3k 1%"
+			(at 30.48 100.33 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_LiFePO4_2S" "yes"
+			(at 30.48 100.33 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_NaIon_2S" "RC0805FR-0724K9L"
+			(at 30.48 100.33 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_NaIon_2S" "24.9k 1%"
+			(at 30.48 100.33 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_NaIon_2S" "yes"
+			(at 30.48 100.33 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_LTO_2S" "100k 1%"
+			(at 30.48 100.33 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_LTO_2S" "RC0805FR-07100KL"
+			(at 30.48 100.33 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Assembly" "Только для 2S с тремя проводами. Для батареи с двумя проводами и своим балансиром не паять."
+			(at 30.48 100.33 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Meshcore:Bal_R")
+		(at 59.69 50.8 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(uuid "504d4fc1-695f-5e1a-8735-57b020664086")
+		(property "Reference" "R51"
+			(at 66.69 48.8 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "220 1%"
+			(at 66.69 51.8 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Meshcore:R_0805_2012Metric"
+			(at 59.69 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0805FR-07220RL"
+			(at 59.69 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "2e19db1d-38d5-5359-bc78-9b61fadb4941")
+		)
+		(pin "2"
+			(uuid "c7a4062e-69ca-510c-b91c-8063b90fdad0")
+		)
+		(instances
+			(project "MeshRepeater2_Power"
+				(path "/4936dedf-697f-5d13-9744-01d670b7457a/b94b0400-37ec-5d3b-b4f2-af41f4a10e9c"
+					(reference "R51")
+					(unit 1)
+					(variant
+						(name "Service_Manual")
+						(dnp no)
+					)
+				)
+			)
+		)
+		(property "Fit_NaIon" "no"
+			(at 59.69 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_NaIon_NoCold" "no"
+			(at 59.69 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_LTO_2S" "yes"
+			(at 59.69 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_LiFePO4_2S" "RC0805FR-07220RL"
+			(at 59.69 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_LiFePO4_2S" "220 1%"
+			(at 59.69 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_LiFePO4_2S" "yes"
+			(at 59.69 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_NaIon_2S" "RC0805FR-07220RL"
+			(at 59.69 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_NaIon_2S" "220 1%"
+			(at 59.69 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_NaIon_2S" "yes"
+			(at 59.69 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_LTO_2S" "220 1%"
+			(at 59.69 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_LTO_2S" "RC0805FR-07220RL"
+			(at 59.69 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Assembly" "Только для 2S с тремя проводами. Для батареи с двумя проводами и своим балансиром не паять."
+			(at 59.69 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Meshcore:Bal_R")
+		(at 92.71 95.25 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(uuid "4b65a93f-af0c-5bd0-a58c-d75a257519c2")
+		(property "Reference" "R53"
+			(at 99.71 93.25 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "30.1 1% 1W"
+			(at 99.71 96.25 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Meshcore:R_2512_6332Metric"
+			(at 92.71 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC2512FR-0730R1L"
+			(at 92.71 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "e2953c6e-ae2f-50f6-8ec4-4ebda1264eb7")
+		)
+		(pin "2"
+			(uuid "b5042d98-2deb-5b40-aff8-f1c2d9da237b")
+		)
+		(instances
+			(project "MeshRepeater2_Power"
+				(path "/4936dedf-697f-5d13-9744-01d670b7457a/b94b0400-37ec-5d3b-b4f2-af41f4a10e9c"
+					(reference "R53")
+					(unit 1)
+					(variant
+						(name "Service_Manual")
+						(dnp no)
+					)
+				)
+			)
+		)
+		(property "Fit_NaIon" "no"
+			(at 92.71 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_NaIon_NoCold" "no"
+			(at 92.71 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_LTO_2S" "yes"
+			(at 92.71 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_LiFePO4_2S" "RC2512FR-0739RL"
+			(at 92.71 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_LiFePO4_2S" "39 1% 1W"
+			(at 92.71 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_LiFePO4_2S" "yes"
+			(at 92.71 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_NaIon_2S" "RC2512FR-0743RL"
+			(at 92.71 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_NaIon_2S" "43 1% 1W"
+			(at 92.71 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_NaIon_2S" "yes"
+			(at 92.71 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_LTO_2S" "30.1 1% 1W"
+			(at 92.71 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_LTO_2S" "RC2512FR-0730R1L"
+			(at 92.71 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Assembly" "Только для 2S с тремя проводами. Для батареи с двумя проводами и своим балансиром не паять."
+			(at 92.71 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Meshcore:Bal_PMOS_GSD")
+		(at 90.17 59.69 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(uuid "3e17ac33-9f3e-5516-aae7-73b8453c5b29")
+		(property "Reference" "Q10"
+			(at 97.17 57.69 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Si2333CDS"
+			(at 97.17 60.69 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Meshcore:SOT-23"
+			(at 90.17 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "Si2333CDS-T1-GE3"
+			(at 90.17 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "cc3cb153-4bf5-51ea-8e78-ef8d7599c107")
+		)
+		(pin "2"
+			(uuid "9841d058-d831-5efb-9807-a0451282ace8")
+		)
+		(pin "3"
+			(uuid "5b3f1193-3bf3-50dc-bd95-27d833fe4f1f")
+		)
+		(instances
+			(project "MeshRepeater2_Power"
+				(path "/4936dedf-697f-5d13-9744-01d670b7457a/b94b0400-37ec-5d3b-b4f2-af41f4a10e9c"
+					(reference "Q10")
+					(unit 1)
+					(variant
+						(name "Service_Manual")
+						(dnp no)
+					)
+				)
+			)
+		)
+		(property "Fit_NaIon" "no"
+			(at 90.17 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_NaIon_NoCold" "no"
+			(at 90.17 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_LTO_2S" "yes"
+			(at 90.17 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_LiFePO4_2S" "Si2333CDS-T1-GE3"
+			(at 90.17 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_LiFePO4_2S" "Si2333CDS"
+			(at 90.17 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_LiFePO4_2S" "yes"
+			(at 90.17 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_NaIon_2S" "Si2333CDS-T1-GE3"
+			(at 90.17 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_NaIon_2S" "Si2333CDS"
+			(at 90.17 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_NaIon_2S" "yes"
+			(at 90.17 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_LTO_2S" "Si2333CDS"
+			(at 90.17 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_LTO_2S" "Si2333CDS-T1-GE3"
+			(at 90.17 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Assembly" "Только для 2S с тремя проводами. Для батареи с двумя проводами и своим балансиром не паять."
+			(at 90.17 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Meshcore:Bal_LMV431A")
+		(at 59.69 95.25 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(uuid "9a692437-f819-59ff-9861-d95a8cb68578")
+		(property "Reference" "U9"
+			(at 66.69 93.25 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "LMV431A"
+			(at 66.69 96.25 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Meshcore:SOT-23-5"
+			(at 59.69 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "LMV431AIM5/NOPB"
+			(at 59.69 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "4"
+			(uuid "26473e6d-c3b4-5b08-8853-e9f7f5757a78")
+		)
+		(pin "3"
+			(uuid "191cddce-c1b3-5e16-bda5-2172292eace0")
+		)
+		(pin "5"
+			(uuid "151014b9-e1cb-56bc-bce5-724ca1ad511a")
+		)
+		(pin "1" (uuid "5cd985d9-02b0-5808-b953-f95ce6ce9b5e"))
+		(pin "2" (uuid "27bcd40e-5f40-5fe7-8896-510a6dfb5344"))
+		(instances
+			(project "MeshRepeater2_Power"
+				(path "/4936dedf-697f-5d13-9744-01d670b7457a/b94b0400-37ec-5d3b-b4f2-af41f4a10e9c"
+					(reference "U9")
+					(unit 1)
+					(variant
+						(name "Service_Manual")
+						(dnp no)
+					)
+				)
+			)
+		)
+		(property "Fit_NaIon" "no"
+			(at 59.69 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_NaIon_NoCold" "no"
+			(at 59.69 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_LTO_2S" "yes"
+			(at 59.69 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_LiFePO4_2S" "LMV431AIM5/NOPB"
+			(at 59.69 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_LiFePO4_2S" "LMV431A"
+			(at 59.69 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_LiFePO4_2S" "yes"
+			(at 59.69 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_NaIon_2S" "LMV431AIM5/NOPB"
+			(at 59.69 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_NaIon_2S" "LMV431A"
+			(at 59.69 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_NaIon_2S" "yes"
+			(at 59.69 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_LTO_2S" "LMV431A"
+			(at 59.69 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_LTO_2S" "LMV431AIM5/NOPB"
+			(at 59.69 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Assembly" "Только для 2S с тремя проводами. Для батареи с двумя проводами и своим балансиром не паять."
+			(at 59.69 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Meshcore:Bal_R")
+		(at 165.1 59.69 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(uuid "b0afff9e-5d87-5166-b53b-bafa97f40bd0")
+		(property "Reference" "R48"
+			(at 172.1 57.69 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "122k 1%"
+			(at 172.1 60.69 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Meshcore:R_0805_2012Metric"
+			(at 165.1 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0805FR-07122KL"
+			(at 165.1 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "13c9d23b-a1d5-552b-aea3-1e753776024f")
+		)
+		(pin "2"
+			(uuid "41e54deb-ab82-582b-9317-354242190ceb")
+		)
+		(instances
+			(project "MeshRepeater2_Power"
+				(path "/4936dedf-697f-5d13-9744-01d670b7457a/b94b0400-37ec-5d3b-b4f2-af41f4a10e9c"
+					(reference "R48")
+					(unit 1)
+					(variant
+						(name "Service_Manual")
+						(dnp no)
+					)
+				)
+			)
+		)
+		(property "Fit_NaIon" "no"
+			(at 165.1 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_NaIon_NoCold" "no"
+			(at 165.1 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_LTO_2S" "yes"
+			(at 165.1 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_LiFePO4_2S" "RC0805FR-0724KL"
+			(at 165.1 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_LiFePO4_2S" "24k 1%"
+			(at 165.1 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_NaIon_2S" "RC0805FR-0751K1L"
+			(at 165.1 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_NaIon_2S" "51.1k 1%"
+			(at 165.1 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_LiFePO4_2S" "yes"
+			(at 165.1 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_NaIon_2S" "yes"
+			(at 165.1 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_LTO_2S" "122k 1%"
+			(at 165.1 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_LTO_2S" "RC0805FR-07122KL"
+			(at 165.1 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Assembly" "Только для 2S с тремя проводами. Для батареи с двумя проводами и своим балансиром не паять."
+			(at 165.1 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Meshcore:Bal_R")
+		(at 165.1 100.33 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(uuid "112f66a7-34d7-54cc-8d7f-bd76f97fed2b")
+		(property "Reference" "R50"
+			(at 172.1 98.33 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k 1%"
+			(at 172.1 101.33 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Meshcore:R_0805_2012Metric"
+			(at 165.1 100.33 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0805FR-07100KL"
+			(at 165.1 100.33 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "75ac5983-8620-5c40-8e78-1f625475fe9b")
+		)
+		(pin "2"
+			(uuid "ef5965ca-64d4-5c1a-9b07-71aaa36ecc72")
+		)
+		(instances
+			(project "MeshRepeater2_Power"
+				(path "/4936dedf-697f-5d13-9744-01d670b7457a/b94b0400-37ec-5d3b-b4f2-af41f4a10e9c"
+					(reference "R50")
+					(unit 1)
+					(variant
+						(name "Service_Manual")
+						(dnp no)
+					)
+				)
+			)
+		)
+		(property "Fit_NaIon" "no"
+			(at 165.1 100.33 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_NaIon_NoCold" "no"
+			(at 165.1 100.33 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_LTO_2S" "yes"
+			(at 165.1 100.33 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_LiFePO4_2S" "RC0805FR-0713K3L"
+			(at 165.1 100.33 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_LiFePO4_2S" "13.3k 1%"
+			(at 165.1 100.33 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_LiFePO4_2S" "yes"
+			(at 165.1 100.33 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_NaIon_2S" "RC0805FR-0724K9L"
+			(at 165.1 100.33 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_NaIon_2S" "24.9k 1%"
+			(at 165.1 100.33 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_NaIon_2S" "yes"
+			(at 165.1 100.33 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_LTO_2S" "100k 1%"
+			(at 165.1 100.33 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_LTO_2S" "RC0805FR-07100KL"
+			(at 165.1 100.33 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Assembly" "Только для 2S с тремя проводами. Для батареи с двумя проводами и своим балансиром не паять."
+			(at 165.1 100.33 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Meshcore:Bal_R")
+		(at 195.58 50.8 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(uuid "63a829da-8ebf-56a0-9562-56cd2b4097f5")
+		(property "Reference" "R47"
+			(at 202.58 48.8 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "220 1%"
+			(at 202.58 51.8 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Meshcore:R_0805_2012Metric"
+			(at 195.58 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC0805FR-07220RL"
+			(at 195.58 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "ae3077bb-ee83-5753-997d-c8ebd5cbad3b")
+		)
+		(pin "2"
+			(uuid "94be28ca-c0d6-558e-8499-8f4e9ed33ad7")
+		)
+		(instances
+			(project "MeshRepeater2_Power"
+				(path "/4936dedf-697f-5d13-9744-01d670b7457a/b94b0400-37ec-5d3b-b4f2-af41f4a10e9c"
+					(reference "R47")
+					(unit 1)
+					(variant
+						(name "Service_Manual")
+						(dnp no)
+					)
+				)
+			)
+		)
+		(property "Fit_NaIon" "no"
+			(at 195.58 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_NaIon_NoCold" "no"
+			(at 195.58 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_LTO_2S" "yes"
+			(at 195.58 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_LiFePO4_2S" "RC0805FR-07220RL"
+			(at 195.58 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_LiFePO4_2S" "220 1%"
+			(at 195.58 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_LiFePO4_2S" "yes"
+			(at 195.58 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_NaIon_2S" "RC0805FR-07220RL"
+			(at 195.58 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_NaIon_2S" "220 1%"
+			(at 195.58 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_NaIon_2S" "yes"
+			(at 195.58 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_LTO_2S" "220 1%"
+			(at 195.58 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_LTO_2S" "RC0805FR-07220RL"
+			(at 195.58 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Assembly" "Только для 2S с тремя проводами. Для батареи с двумя проводами и своим балансиром не паять."
+			(at 195.58 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Meshcore:Bal_R")
+		(at 227.33 95.25 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(uuid "1b07b3a5-db33-5b21-a0b4-c9953cc08148")
+		(property "Reference" "R49"
+			(at 234.33 93.25 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "30.1 1% 1W"
+			(at 234.33 96.25 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Meshcore:R_2512_6332Metric"
+			(at 227.33 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "RC2512FR-0730R1L"
+			(at 227.33 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "e496375f-6a7b-5c94-a90e-c0832ec61c02")
+		)
+		(pin "2"
+			(uuid "7cca75c1-3a5e-52b1-a06e-5b3531ea35c7")
+		)
+		(instances
+			(project "MeshRepeater2_Power"
+				(path "/4936dedf-697f-5d13-9744-01d670b7457a/b94b0400-37ec-5d3b-b4f2-af41f4a10e9c"
+					(reference "R49")
+					(unit 1)
+					(variant
+						(name "Service_Manual")
+						(dnp no)
+					)
+				)
+			)
+		)
+		(property "Fit_NaIon" "no"
+			(at 227.33 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_NaIon_NoCold" "no"
+			(at 227.33 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_LTO_2S" "yes"
+			(at 227.33 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_LiFePO4_2S" "RC2512FR-0739RL"
+			(at 227.33 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_LiFePO4_2S" "39 1% 1W"
+			(at 227.33 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_LiFePO4_2S" "yes"
+			(at 227.33 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_NaIon_2S" "RC2512FR-0743RL"
+			(at 227.33 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_NaIon_2S" "43 1% 1W"
+			(at 227.33 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_NaIon_2S" "yes"
+			(at 227.33 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_LTO_2S" "30.1 1% 1W"
+			(at 227.33 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_LTO_2S" "RC2512FR-0730R1L"
+			(at 227.33 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Assembly" "Только для 2S с тремя проводами. Для батареи с двумя проводами и своим балансиром не паять."
+			(at 227.33 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Meshcore:Bal_PMOS_GSD")
+		(at 224.79 59.69 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(uuid "bf276c3b-884c-5048-8913-1e3f9c22b336")
+		(property "Reference" "Q9"
+			(at 231.79 57.69 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Si2333CDS"
+			(at 231.79 60.69 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Meshcore:SOT-23"
+			(at 224.79 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "Si2333CDS-T1-GE3"
+			(at 224.79 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "c59011a3-45e6-5b5b-becf-36a43cbcb0b9")
+		)
+		(pin "2"
+			(uuid "9f86b6cb-5bd9-5a27-9c7a-f8675f3a4cbb")
+		)
+		(pin "3"
+			(uuid "5a8c2073-b518-5485-99c0-48d5fc12f0d1")
+		)
+		(instances
+			(project "MeshRepeater2_Power"
+				(path "/4936dedf-697f-5d13-9744-01d670b7457a/b94b0400-37ec-5d3b-b4f2-af41f4a10e9c"
+					(reference "Q9")
+					(unit 1)
+					(variant
+						(name "Service_Manual")
+						(dnp no)
+					)
+				)
+			)
+		)
+		(property "Fit_NaIon" "no"
+			(at 224.79 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_NaIon_NoCold" "no"
+			(at 224.79 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_LTO_2S" "yes"
+			(at 224.79 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_LiFePO4_2S" "Si2333CDS-T1-GE3"
+			(at 224.79 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_LiFePO4_2S" "Si2333CDS"
+			(at 224.79 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_LiFePO4_2S" "yes"
+			(at 224.79 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_NaIon_2S" "Si2333CDS-T1-GE3"
+			(at 224.79 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_NaIon_2S" "Si2333CDS"
+			(at 224.79 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_NaIon_2S" "yes"
+			(at 224.79 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_LTO_2S" "Si2333CDS"
+			(at 224.79 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_LTO_2S" "Si2333CDS-T1-GE3"
+			(at 224.79 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Assembly" "Только для 2S с тремя проводами. Для батареи с двумя проводами и своим балансиром не паять."
+			(at 224.79 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Meshcore:Bal_LMV431A")
+		(at 195.58 95.25 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(uuid "5aa3dd3f-2e62-5881-99e8-3b08520409e0")
+		(property "Reference" "U8"
+			(at 202.58 93.25 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "LMV431A"
+			(at 202.58 96.25 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Meshcore:SOT-23-5"
+			(at 195.58 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "LMV431AIM5/NOPB"
+			(at 195.58 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "4"
+			(uuid "04e1cfb0-3739-5d47-b2ec-eb567e04c363")
+		)
+		(pin "3"
+			(uuid "5a8ead51-abc1-534d-a178-f9b6cca6baf3")
+		)
+		(pin "5"
+			(uuid "ea618c33-7595-505c-9f0b-17885a167d07")
+		)
+		(pin "1" (uuid "5067c370-c46c-53ad-919f-b19a602d5322"))
+		(pin "2" (uuid "c0234340-2d6a-5859-8469-a6ed5db5b132"))
+		(instances
+			(project "MeshRepeater2_Power"
+				(path "/4936dedf-697f-5d13-9744-01d670b7457a/b94b0400-37ec-5d3b-b4f2-af41f4a10e9c"
+					(reference "U8")
+					(unit 1)
+					(variant
+						(name "Service_Manual")
+						(dnp no)
+					)
+				)
+			)
+		)
+		(property "Fit_NaIon" "no"
+			(at 195.58 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_NaIon_NoCold" "no"
+			(at 195.58 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_LTO_2S" "yes"
+			(at 195.58 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_LiFePO4_2S" "LMV431AIM5/NOPB"
+			(at 195.58 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_LiFePO4_2S" "LMV431A"
+			(at 195.58 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_LiFePO4_2S" "yes"
+			(at 195.58 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_NaIon_2S" "LMV431AIM5/NOPB"
+			(at 195.58 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_NaIon_2S" "LMV431A"
+			(at 195.58 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Fit_NaIon_2S" "yes"
+			(at 195.58 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value_LTO_2S" "LMV431A"
+			(at 195.58 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN_LTO_2S" "LMV431AIM5/NOPB"
+			(at 195.58 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Assembly" "Только для 2S с тремя проводами. Для батареи с двумя проводами и своим балансиром не паять."
+			(at 195.58 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 27.94 40.64)
+			(xy 92.71 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3aec8647-d255-5fd3-9952-bfa62dc5b102")
+	)
+	(wire
+		(pts
+			(xy 30.48 40.64)
+			(xy 30.48 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0699f3f4-561b-5e2c-9fa0-74528ac48e75")
+	)
+	(wire
+		(pts
+			(xy 30.48 63.5)
+			(xy 30.48 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5215bb6b-c3d9-54e0-b647-1442ee87a3e1")
+	)
+	(wire
+		(pts
+			(xy 30.48 104.14)
+			(xy 30.48 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b475886-4fb9-526d-bee7-52e2e3f1b580")
+	)
+	(wire
+		(pts
+			(xy 59.69 40.64)
+			(xy 59.69 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48819886-ee9a-50b2-a545-a299ecb19d92")
+	)
+	(wire
+		(pts
+			(xy 59.69 54.61)
+			(xy 59.69 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b70b9e60-c5da-548a-a460-df9cc643edba")
+	)
+	(wire
+		(pts
+			(xy 59.69 59.69)
+			(xy 85.09 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d41aad11-28b5-567c-97dd-39ec4b82ec68")
+	)
+	(wire
+		(pts
+			(xy 92.71 40.64)
+			(xy 92.71 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c3c08e2-d88e-5f53-810e-9ceb2c51e76f")
+	)
+	(wire
+		(pts
+			(xy 92.71 64.77)
+			(xy 92.71 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9a1d87a-f378-5d0f-aa78-496a859c8c05")
+	)
+	(wire
+		(pts
+			(xy 92.71 99.06)
+			(xy 92.71 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2fa15c5-7090-50fc-b2c7-87fa27ba9777")
+	)
+	(wire
+		(pts
+			(xy 30.48 80.01)
+			(xy 44.45 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be6e8f47-e576-5688-8d6c-1e19e1569ec6")
+	)
+	(wire
+		(pts
+			(xy 44.45 80.01)
+			(xy 44.45 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28242b75-1470-506c-9f72-6d69560c53ec")
+	)
+	(wire
+		(pts
+			(xy 44.45 95.25)
+			(xy 54.61 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9a3f9ed-7205-5289-8974-535ca2ceb3db")
+	)
+	(wire
+		(pts
+			(xy 59.69 100.33)
+			(xy 59.69 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c18ff1a7-86d3-5cef-ae2e-21614cf52a5c")
+	)
+	(wire
+		(pts
+			(xy 20.32 120.65)
+			(xy 92.71 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d13d7f6-8420-5fa4-bd3a-7204b4b5373d")
+	)
+	(junction
+		(at 30.48 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cc3af3f7-741e-5989-a74e-19cce9538073")
+	)
+	(junction
+		(at 59.69 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "935065af-afcd-5600-96ad-f4bf3a752da3")
+	)
+	(junction
+		(at 30.48 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1177b97e-1389-51d2-b2e9-1bcb8095ef9f")
+	)
+	(junction
+		(at 59.69 59.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "eb9a59e6-72d3-5915-9507-e38bc54d78db")
+	)
+	(junction
+		(at 30.48 120.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c8046056-ba52-586e-870e-60b628f53898")
+	)
+	(junction
+		(at 59.69 120.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e8fc402e-9a16-581f-af52-107e4d6eab04")
+	)
+	(global_label "BAT_MID"
+		(shape input)
+		(at 27.94 40.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ccd841c1-1f29-5d27-9c9d-156f2385c092")
+	)
+	(label "LOWER_REF"
+		(at 30.48 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3cf61bd6-c69b-5ebc-ac5f-234a77fd29c1")
+	)
+	(label "LOWER_GATE"
+		(at 59.69 59.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e50fb0db-b0d1-52ce-9ead-adf15bafa4c3")
+	)
+	(label "LOWER_DRAIN"
+		(at 92.71 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8af4b7bc-194f-5be7-ae9b-813534601bda")
+	)
+	(wire
+		(pts
+			(xy 154.94 40.64)
+			(xy 227.33 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6c0eba0-9708-5e5a-8996-eaa4873d603c")
+	)
+	(wire
+		(pts
+			(xy 165.1 40.64)
+			(xy 165.1 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2985134a-3a63-55d0-a717-87ede8074881")
+	)
+	(wire
+		(pts
+			(xy 165.1 63.5)
+			(xy 165.1 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3cb1e44c-cb54-5594-82fb-0ac809986f6e")
+	)
+	(wire
+		(pts
+			(xy 165.1 104.14)
+			(xy 165.1 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f690970-c8b6-55e3-8328-aac645cb0b8a")
+	)
+	(wire
+		(pts
+			(xy 195.58 40.64)
+			(xy 195.58 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8516625-80af-523c-b23a-bcef2a5f96fe")
+	)
+	(wire
+		(pts
+			(xy 195.58 54.61)
+			(xy 195.58 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f69be06-5cd8-50d2-afcb-976031cc38ea")
+	)
+	(wire
+		(pts
+			(xy 195.58 59.69)
+			(xy 219.71 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf7da1b7-2a25-52dc-9e1f-c749db293554")
+	)
+	(wire
+		(pts
+			(xy 227.33 40.64)
+			(xy 227.33 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "822eb7bd-20d2-5c4c-bca3-0bfbde1b34da")
+	)
+	(wire
+		(pts
+			(xy 227.33 64.77)
+			(xy 227.33 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba5aefe4-fbf5-52f8-973f-c1280891eb9b")
+	)
+	(wire
+		(pts
+			(xy 227.33 99.06)
+			(xy 227.33 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3950888-1ac7-5b07-aaec-6441d85e03c1")
+	)
+	(wire
+		(pts
+			(xy 165.1 80.01)
+			(xy 180.34 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1365b099-3285-5a5e-be38-c1f9e538ed21")
+	)
+	(wire
+		(pts
+			(xy 180.34 80.01)
+			(xy 180.34 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ded34a6a-c39a-593a-9ce0-1d3fdc99dfdb")
+	)
+	(wire
+		(pts
+			(xy 180.34 95.25)
+			(xy 190.5 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0985f4e-1332-508d-82e2-eabd2afee2db")
+	)
+	(wire
+		(pts
+			(xy 195.58 100.33)
+			(xy 195.58 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05b4accb-59ed-5fbf-bb07-649e840978ce")
+	)
+	(wire
+		(pts
+			(xy 154.94 120.65)
+			(xy 227.33 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34cce1d3-4135-5c01-8b9d-459c1ee8e437")
+	)
+	(junction
+		(at 165.1 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "937bf5a3-8101-5bd3-a89a-7c8ecc287e67")
+	)
+	(junction
+		(at 195.58 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "728e75a5-990e-5764-b2a9-2949423ff004")
+	)
+	(junction
+		(at 165.1 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "141951ff-8e0d-5a11-b5b2-04031eb652f4")
+	)
+	(junction
+		(at 195.58 59.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4a1c9dd0-deaf-5754-9704-f5764d918595")
+	)
+	(junction
+		(at 165.1 120.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "be969a4c-7a20-5f96-b3d9-c07c1cb8b06d")
+	)
+	(junction
+		(at 195.58 120.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d219eda5-5995-5211-8718-9a566da2e2d2")
+	)
+	(global_label "BAT"
+		(shape input)
+		(at 154.94 40.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2e08b5a1-b098-5361-a264-5a30434e2934")
+	)
+	(global_label "BAT_MID"
+		(shape input)
+		(at 154.94 120.65 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "87050664-03dd-5b77-9a82-278a5621cd89")
+	)
+	(label "UPPER_REF"
+		(at 165.1 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3b2c0bb9-15e0-5f1c-ab87-8cbce002e8b0")
+	)
+	(label "UPPER_GATE"
+		(at 195.58 59.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d1fab8b8-7814-5011-b74c-2502420abca1")
+	)
+	(label "UPPER_DRAIN"
+		(at 227.33 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6cea5c0f-e2df-59ff-ba37-3c3736c4056d")
+	)
+	(global_label "BAT_MID_CONN"
+		(shape bidirectional)
+		(at 48.26 175.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a9a3dcff-cf7f-517f-87b5-f2878569d1c5")
+	)
+	(global_label "BAT_CONN"
+		(shape bidirectional)
+		(at 48.26 170.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "715eec9b-4a49-54f0-93c6-fcbda459b9ee")
+	)
+	(symbol
+		(lib_id "Meshcore:GND")
+		(at 20.32 123.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2603af61-1285-587a-a73d-dfe86b64c580")
+		(property "Reference" "#PWR19873"
+			(at 20.32 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 20.32 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 20.32 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 20.32 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 20.32 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e2d60f9b-fb49-5cca-8fe1-bae578b1a3a9")
+		)
+		(instances
+			(project "MeshRepeater2_Power"
+				(path "/4936dedf-697f-5d13-9744-01d670b7457a/b94b0400-37ec-5d3b-b4f2-af41f4a10e9c"
+					(reference "#PWR19873")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 20.32 120.65)
+			(xy 20.32 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7706044d-6ccd-5d2e-85b3-2d964d1720cd")
+	)
+	(text "Балансир двух ячеек"
+		(exclude_from_sim no)
+		(at 15.24 15.24 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "4cf849cf-6952-561f-a505-a305f292383d")
+	)
+	(text "Примечания"
+		(exclude_from_sim no)
+		(at 15.24 244.5 0)
+		(effects
+			(font
+				(size 1.9 1.9)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "00f4df0e-0434-53f7-af10-999edc5ddfb9")
+	)
+	(text "На схеме показаны номиналы LTO. Для других батарей выберите строку таблицы."
+		(exclude_from_sim no)
+		(at 15.24 250.2 0)
+		(effects
+			(font
+				(size 1.68 1.68)
+			)
+			(justify left)
+		)
+		(uuid "b115f4d8-933f-5e7f-b7f4-b182ecaf4e59")
+	)
+	(text "R49 и R53 — 2512, 1 Вт. Номинал зависит от батареи."
+		(exclude_from_sim no)
+		(at 151.13 250.2 0)
+		(effects
+			(font
+				(size 1.68 1.68)
+			)
+			(justify left)
+		)
+		(uuid "993ab27b-0398-5175-bd9e-faee40fbad3c")
+	)
+	(text "J12: 1 — плюс, 2 — соединение ячеек, 3 — минус батареи."
+		(exclude_from_sim no)
+		(at 151.13 257.92 0)
+		(effects
+			(font
+				(size 1.68 1.68)
+			)
+			(justify left)
+		)
+		(uuid "b8feba73-454e-518d-9b66-cd72ee49220e")
+	)
+	(text "Для 2S с собственным балансиром и двумя проводами J12.2 пуст."
+		(exclude_from_sim no)
+		(at 151.13 261.78 0)
+		(effects
+			(font
+				(size 1.68 1.68)
+			)
+			(justify left)
+		)
+		(uuid "0ed98530-c69c-5786-b1ff-478868e00c27")
+	)
+	(text_box "Нижняя ячейка"
+		(exclude_from_sim no)
+		(at 35.21 30.1 0)
+		(size 27.58 5.8)
+		(margins 1.15 0.6 1.15 0.6)
+		(stroke
+			(width 0.12)
+			(type default)
+			(color 130 141 143 1)
+		)
+		(fill
+			(type color)
+			(color 195 225 230 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.1 2.1)
+				(bold yes)
+				(color 25 36 39 1)
+			)
+			(justify left)
+		)
+		(uuid "0b8aec30-9a2e-52df-ab89-2408189b09c7")
+	)
+	(text_box "Верхняя ячейка"
+		(exclude_from_sim no)
+		(at 168.59 30.1 0)
+		(size 28.83 5.8)
+		(margins 1.15 0.6 1.15 0.6)
+		(stroke
+			(width 0.12)
+			(type default)
+			(color 130 141 143 1)
+		)
+		(fill
+			(type color)
+			(color 195 225 230 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.1 2.1)
+				(bold yes)
+				(color 25 36 39 1)
+			)
+			(justify left)
+		)
+		(uuid "9a151e15-3ccd-572a-970a-2aeb1c196b76")
+	)
+	(text_box "Защита · F2, D7"
+		(exclude_from_sim no)
+		(at 62.16 177.3 0)
+		(size 37.68 5.4)
+		(margins 1.15 0.6 1.15 0.6)
+		(stroke
+			(width 0.12)
+			(type default)
+			(color 130 141 143 1)
+		)
+		(fill
+			(type color)
+			(color 226 229 229 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.8 1.8)
+				(color 25 36 39 1)
+			)
+			(justify left)
+			(href "#7")
+		)
+		(uuid "9fbe8155-87de-5b7e-9dae-29af430dcc6e")
+	)
+	(text "Номиналы на одну ячейку" (at 150 155 0) (effects (font (face "Arial") (size 2.5 2.5) (bold yes)) (justify left)) (uuid "c5ac6f80-4dec-5103-8b2f-0fcfde437ae2"))
+	(text "Батарея" (at 150 163 0) (effects (font (face "Arial") (size 1.8 1.8) (bold yes)) (justify left)) (uuid "43e36897-4231-51e1-94dc-c1533a2a040d"))
+	(text "R48 / R52" (at 184 163 0) (effects (font (face "Arial") (size 1.8 1.8) (bold yes)) (justify left)) (uuid "22a7e398-a4f8-56ba-b20e-fbc933929464"))
+	(text "R50 / R54" (at 218 163 0) (effects (font (face "Arial") (size 1.8 1.8) (bold yes)) (justify left)) (uuid "74bd8c6d-afc9-5d5f-ab1c-e9d9100630af"))
+	(text "R49 / R53" (at 250 163 0) (effects (font (face "Arial") (size 1.8 1.8) (bold yes)) (justify left)) (uuid "d9ba3d39-d9bf-5858-b12d-cb305c5c2df7"))
+	(text "Начало¹" (at 284 163 0) (effects (font (face "Arial") (size 1.8 1.8) (bold yes)) (justify left)) (uuid "1cbfbce9-79ae-5760-8b91-ab7a4ab8e167"))
+	(text "Ток модели" (at 321 163 0) (effects (font (face "Arial") (size 1.8 1.8) (bold yes)) (justify left)) (uuid "28d02b3c-fea8-5eee-a650-1940548d4a15"))
+	(text "LTO 2S" (at 150 170 0) (effects (font (face "Arial") (size 1.8 1.8)) (justify left)) (uuid "c63d689c-bdbc-57b2-bf32-c41aa73c5f6c"))
+	(text "122 кОм" (at 184 170 0) (effects (font (face "Arial") (size 1.8 1.8)) (justify left)) (uuid "ccfce1ee-b5ca-5ecc-b35d-b367023bd68e"))
+	(text "100 кОм" (at 218 170 0) (effects (font (face "Arial") (size 1.8 1.8)) (justify left)) (uuid "6eb10ab3-b188-5600-bbbd-91237be5aff5"))
+	(text "30,1 Ом" (at 250 170 0) (effects (font (face "Arial") (size 1.8 1.8)) (justify left)) (uuid "d3382c70-979a-52b1-b54e-fc808d3e73e7"))
+	(text "2,767 В" (at 284 170 0) (effects (font (face "Arial") (size 1.8 1.8)) (justify left)) (uuid "c0f868b7-7c40-5dab-85c7-37b5ac30ec47"))
+	(text "99,9 мА при 2,80 В" (at 321 170 0) (effects (font (face "Arial") (size 1.8 1.8)) (justify left)) (uuid "61ee50a3-f37b-5f1f-9442-9319b81136a6"))
+	(text "Na-ion 2S" (at 150 177 0) (effects (font (face "Arial") (size 1.8 1.8)) (justify left)) (uuid "a9fe94f2-54fe-5b03-aaef-d593e1bccd0e"))
+	(text "51,1 кОм" (at 184 177 0) (effects (font (face "Arial") (size 1.8 1.8)) (justify left)) (uuid "a33afe72-9c1e-5886-95dd-155341e5aff3"))
+	(text "24,9 кОм" (at 218 177 0) (effects (font (face "Arial") (size 1.8 1.8)) (justify left)) (uuid "a443ce57-df75-5254-bedf-8b4aa63bc088"))
+	(text "43 Ом" (at 250 177 0) (effects (font (face "Arial") (size 1.8 1.8)) (justify left)) (uuid "67a1b1c2-9b6a-5ff3-b970-a63a4bb4bf1b"))
+	(text "3,782 В" (at 284 177 0) (effects (font (face "Arial") (size 1.8 1.8)) (justify left)) (uuid "cd91dad5-75b7-5c05-8368-f9ccff52dfe3"))
+	(text "105,5 мА при 4,00 В" (at 321 177 0) (effects (font (face "Arial") (size 1.8 1.8)) (justify left)) (uuid "481157ef-b543-58dc-8407-5dd3aa2eee8f"))
+	(text "LiFePO4 2S" (at 150 184 0) (effects (font (face "Arial") (size 1.8 1.8)) (justify left)) (uuid "ffbe9076-c463-554a-a606-0c6863918c9a"))
+	(text "24 кОм" (at 184 184 0) (effects (font (face "Arial") (size 1.8 1.8)) (justify left)) (uuid "13bbcf7e-9390-5691-9f1b-63236b617139"))
+	(text "13,3 кОм" (at 218 184 0) (effects (font (face "Arial") (size 1.8 1.8)) (justify left)) (uuid "702f301d-e549-52f8-865f-16effd312fb7"))
+	(text "39 Ом" (at 250 184 0) (effects (font (face "Arial") (size 1.8 1.8)) (justify left)) (uuid "1a2edfcd-5a9f-5ed2-9da3-dab97ab5c749"))
+	(text "3,473 В" (at 284 184 0) (effects (font (face "Arial") (size 1.8 1.8)) (justify left)) (uuid "07d94bc8-29b3-5a06-a1d6-601adcabc3a1"))
+	(text "104,5 мА при 3,65 В" (at 321 184 0) (effects (font (face "Arial") (size 1.8 1.8)) (justify left)) (uuid "bbab88da-f47d-5a30-9ea2-2c5da2cb84d6"))
+	(text "¹ Напряжение ячейки при токе балансира 1 мА по расчёту." (at 150 193 0) (effects (font (face "Arial") (size 1.6 1.6)) (justify left)) (uuid "2389d808-154e-5727-bc7f-98abb3c7238c"))
+)

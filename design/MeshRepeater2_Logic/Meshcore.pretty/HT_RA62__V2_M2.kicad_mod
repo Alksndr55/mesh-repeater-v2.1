@@ -1,0 +1,367 @@
+(footprint "HT_RA62__V2_M2"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(locked yes)
+	(layer "F.Cu")
+	(descr "HeltecHT-RA62 16x17mm stampmodule,2mm pitch. IPEXmoduleantenna used.")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "b409cb63-79f0-44e0-9309-3960d39a1b4f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "HT_RA62__V2_M2"
+		(at 0 19 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "14f9a9ac-3f86-4fa4-8506-5b6f94cb620f")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f2f03832-0298-474d-8c89-80d79b0b064a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "HT-RA62 antenna through pin 1 ANT to J13 SMA. Module RF selector: fit R1=0 ohm for ANT; remove/do not fit R2 for IPEX. HF/LF band variant must match the antenna and firmware."
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0b5ae9e1-f29a-46c7-aead-99fbeb811e64")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "MPN" "HT-RA62 band variant TBD"
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "7a641bc9-8b46-410e-9924-79bbfb069dbc")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC" ""
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "cda1b7b1-e9ae-4dbf-aad9-210bd9618702")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Vendor" ""
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "b552d77a-a4d4-4a18-ae1d-4d9b5f816788")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Vendor URL" ""
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "334abf2e-47db-4170-8cbe-55eb493ce5bd")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Fit_NaIon" "yes"
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "e45c7f29-491c-408b-8ebe-5ea1fbeadd7c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Fit_LTO_2S" "yes"
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "cea6324e-a19e-4d55-b990-0872b398280b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value_NaIon" "HT-RA62"
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "728ec882-5e19-4348-ab25-24f388e85cab")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value_LTO_2S" "HT-RA62"
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "b3fae69e-e2d0-466c-9f91-acc7869a92fc")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Assembly" "Для антенны на J13 нужна перемычка R1 на самом HT-RA62. R2 на модуле не паять."
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "7ac64250-f174-46a3-9122-8a58dc41c793")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Nominal" "HT-RA62"
+		(at 0 -1.921 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "f272596f-72da-4ff3-b267-6eac991971a4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "MPN_NaIon" "HT-RA62 band variant TBD"
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "54d2dc80-1611-4be0-984a-d7248d879e37")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN_LTO_2S" "HT-RA62 band variant TBD"
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "688181e3-e720-4231-b28c-461c7f0cd031")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Fit_NaIon_NoCold" "yes"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "9fc840c1-2098-4171-9913-edb57ad9f9f1")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value_NaIon_NoCold" "HT-RA62"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "a79f53a1-15a8-4b0e-b80c-e5eb311e0cd6")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN_NaIon_NoCold" "HT-RA62 band variant TBD"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "20ee0a0b-dd47-477c-b16f-86c45a40f2e6")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd exclude_from_pos_files)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -9.2 -9)
+		(end 9.2 9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "7cd13b9c-77b2-4d01-8efe-272d090a362f")
+	)
+	(fp_rect
+		(start -8 -8.5)
+		(end 8 8.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "39b1b6b9-bc7a-4357-b23f-fc388b3d00fb")
+	)
+	(pad "1" smd rect
+		(at -8 -7)
+		(size 1.8 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(clearance 0.25)
+		(uuid "65a9856c-e68e-4266-b041-9783174f0737")
+	)
+	(pad "2" smd rect
+		(at -8 -5)
+		(size 1.8 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "491129f2-cfd2-4103-9e69-232e1a86d91b")
+	)
+	(pad "3" smd rect
+		(at -8 -3)
+		(size 1.8 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b3594305-737b-4bb6-83d2-a7675b146844")
+	)
+	(pad "4" smd rect
+		(at -8 -1)
+		(size 1.8 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "5f7dad5e-2e79-4e62-b174-15cc551e68c8")
+	)
+	(pad "5" smd rect
+		(at -8 1)
+		(size 1.8 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "42a0aaae-64d3-49d7-a6cb-1e4c01531ca7")
+	)
+	(pad "6" smd rect
+		(at -8 3)
+		(size 1.8 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "2f9e0ab2-eb7e-4812-8d76-8e440abb418c")
+	)
+	(pad "7" smd rect
+		(at -8 5)
+		(size 1.8 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0a122ecd-4388-48a1-9fb7-f372709b3ef0")
+	)
+	(pad "8" smd rect
+		(at -8 7)
+		(size 1.8 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f2afd499-68be-4795-b1f3-b09ff3bd5dd3")
+	)
+	(pad "9" smd rect
+		(at 8 7)
+		(size 1.8 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "8a0c5967-e6ba-4f43-9d38-170e3c297acb")
+	)
+	(pad "10" smd rect
+		(at 8 5)
+		(size 1.8 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "7adcff3b-efb6-493e-884d-d4d4e1cef1af")
+	)
+	(pad "11" smd rect
+		(at 8 3)
+		(size 1.8 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "4c744019-483d-4b1a-883f-9ba021c8558e")
+	)
+	(pad "12" smd rect
+		(at 8 1)
+		(size 1.8 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "14b7dfa1-877b-4296-9338-e394e05d5894")
+	)
+	(pad "13" smd rect
+		(at 8 -1)
+		(size 1.8 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "49818002-f9b7-453e-9e46-a174112b232c")
+	)
+	(pad "14" smd rect
+		(at 8 -3)
+		(size 1.8 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c1dd9ef4-32f0-44a1-85ad-f105e3b64cb3")
+	)
+	(pad "15" smd rect
+		(at 8 -5)
+		(size 1.8 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ffc7e99e-170f-4ade-a14e-cbf2a6e7b4b3")
+	)
+	(pad "16" smd rect
+		(at 8 -7)
+		(size 1.8 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "2e0a62be-ee95-4bca-af28-f0225bf40b78")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/Heltec_HT_RA62_Approx.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

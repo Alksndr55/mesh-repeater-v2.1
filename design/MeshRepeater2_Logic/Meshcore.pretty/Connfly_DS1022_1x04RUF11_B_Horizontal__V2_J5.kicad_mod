@@ -1,0 +1,312 @@
+(footprint "Connfly_DS1022_1x04RUF11_B_Horizontal__V2_J5"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Connfly DS1022-1x40RUF11-B cut to4pins. Drawing: https://en.connfly.com/static/upload/file/pdf/DS1022.pdf#page=1. Simplified envelope STEP model.")
+	(property "Reference" "REF**"
+		(at 0 -2.27 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "21e82415-f57e-48f8-a770-9562cba40303")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" "Connfly_DS1022_1x04RUF11_B_Horizontal__V2_J5"
+		(at 0 9.89 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7a1d6783-24dd-4d81-813a-7fcea83b06db")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "981ec5cc-f30c-4366-9bbf-5556dda21ff6")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "UART, угловая гребёнка 1×4, шаг 2,54 мм. 1 — GND, 2 — 3,3 В, 3 — UART_TX, 4 — UART_RX."
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "63c1aaec-0eb4-4948-9fd2-b8104a75c042")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "MPN" "DS1022-1x40RUF11-B cut to4pins"
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "720e522f-5e23-44b0-91e8-9d3fc1827b57")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC" ""
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "0a9655d9-af74-45dc-90ea-d6d0fe086eaa")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Vendor" "Danomsk"
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "b5e952a2-b814-4c6c-9d5d-71be1772fa41")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Vendor URL" "https://www.danomsk.ru/shop/7-kommutatsiya/121-razemy/306-soediniteli-pryamougolnye/202688-pls-40r2-ds1022-1x40ruf11-b-vilka-uglovaya-2-54mm-connfly/"
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "b27585aa-8a3d-4cb5-a1e0-bbcf44ecda99")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Fit_NaIon" "yes"
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "3734f14b-8973-4964-afe6-42a403abb961")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Fit_LTO_2S" "yes"
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "6ccd44a7-6674-41fd-9fa9-de9c64fe9ed4")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value_NaIon" "UART3V3"
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "afb4cdd6-d06c-4deb-a212-42b4ffa170ca")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value_LTO_2S" "UART3V3"
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "e2d1a455-813a-4048-ab1c-6e5182bb404e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Assembly" "По выбору. Настройка."
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "cc2c2215-785e-46a4-8524-95c92d40b2b1")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Nominal" "UART"
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "816bb958-34ac-49ff-91ee-358485458198")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN_NaIon" "DS1022-1x40RUF11-B cut to4pins"
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "09424564-45b1-437a-a027-e9270b6426b0")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN_LTO_2S" "DS1022-1x40RUF11-B cut to4pins"
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "23f74bd6-8af7-4440-b764-8ee9184c8d92")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Fit_NaIon_NoCold" "yes"
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "076586ed-79c8-47b7-971b-a230d94c2a23")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value_NaIon_NoCold" "UART3V3"
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "6b2d43e2-22c2-4843-9183-77c12b90832f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN_NaIon_NoCold" "DS1022-1x40RUF11-B cut to4pins"
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "a1f496d4-ff94-4fd3-9dd6-ed7bf9aa50a9")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.5 -1.52)
+		(end 7.5 9.14)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "bfa0f49b-9563-4c10-a356-d7060345340c")
+	)
+	(fp_rect
+		(start -1.35 -1.37)
+		(end 1.35 8.99)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "30017e17-1bee-426e-b6d2-8ad8a6fbb8d5")
+	)
+	(fp_rect
+		(start -1.25 -1.27)
+		(end 1.25 8.89)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "0c9c23b1-0f0c-41fb-a956-a45b8ae32460")
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 1.8 1.8)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "637bddac-a291-429e-a50a-941427d2e55f")
+	)
+	(pad "2" thru_hole circle
+		(at 0 2.54)
+		(size 1.8 1.8)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "969e2328-0aa9-4ccd-831e-95229c4d20dd")
+	)
+	(pad "3" thru_hole circle
+		(at 0 5.08)
+		(size 1.8 1.8)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e8c9de04-393a-4ffd-a635-c552ca260484")
+	)
+	(pad "4" thru_hole circle
+		(at 0 7.62)
+		(size 1.8 1.8)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "3237517b-9c9e-4dfe-8371-4378b2010823")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/Connfly_DS1022_1x04RUF11_B_Horizontal.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
